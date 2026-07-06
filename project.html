@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مشروع رقمي ناجح | وكالة الفردوس</title>
+    <meta name="description" content="عرض مشروع وكالة الفردوس  تفاصيل وحالة دراسة حقيقية." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .project-hero-img {
+            height: 500px;
+            border-radius: var(--radius-xl);
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.2), rgba(0, 184, 255, 0.15));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            margin-bottom: 60px;
+        }
+
+        .project-meta {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+
+        .project-meta-item strong {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 4px;
+        }
+
+        .project-meta-item span {
+            font-size: 0.95rem;
+        }
+
+        .project-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .project-content h2 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            margin-top: 40px;
+        }
+
+        .project-content h2:first-child {
+            margin-top: 0;
+        }
+
+        .project-content p {
+            color: var(--text-secondary);
+            line-height: 1.9;
+            margin-bottom: 16px;
+        }
+
+        .tech-tags {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .tech-tag {
+            padding: 6px 16px;
+            background: rgba(0, 102, 255, 0.1);
+            border: 1px solid rgba(0, 102, 255, 0.2);
+            border-radius: var(--radius-full);
+            color: var(--secondary);
+            font-size: 0.85rem;
+            font-weight: 600;
+            font-family: var(--font-en);
+        }
+
+        .project-sidebar {
+            position: sticky;
+            top: 100px;
+        }
+
+        .sidebar-card {
+            padding: 28px;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-card h3 {
+            font-size: 1rem;
+            margin-bottom: 16px;
+        }
+
+        .result-stat {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .result-stat:last-child {
+            border-bottom: none;
+        }
+
+        .result-stat span:first-child {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .result-stat strong {
+            color: var(--primary);
+            font-family: var(--font-en);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin: 32px 0;
+        }
+
+        .gallery-item {
+            border-radius: var(--radius-lg);
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .related-card {
+            padding: 20px;
+        }
+
+        .related-img {
+            height: 140px;
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+
+        .related-card h4 {
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .related-card span {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 900px) {
+            .project-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .project-sidebar {
+                position: static;
+            }
+
+            .related-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" class="nav-link active" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span
+                        class="theme-icon">☀️</span></button><a href="request-project.html"
+                    class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main style="padding-top: var(--header-h);">
+        <div class="container" style="padding-top: 60px; padding-bottom: 100px;">
+            <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><a
+                    href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a><span></span><span>متجر الأناقة الرقمية</span></div>
+            <div style="margin-top: 32px;">
+                <span class="portfolio-tag"
+                    style="display: inline-block; padding: 3px 10px; background: rgba(0,102,255,0.1); border: 1px solid rgba(0,102,255,0.2); border-radius: 20px; color: #00B8FF; font-size: 0.75rem; font-weight: 700; margin-bottom: 16px;">تجارة
+                    إلكترونية</span>
+                <h1 class="reveal-up" style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 16px;">متجر الأناقة <span
+                        class="gradient-text">الرقمية</span></h1>
+                <div class="project-meta reveal-up">
+                    <div class="project-meta-item"><strong>العميل</strong><span>شركة الأناقة الرقمية</span></div>
+                    <div class="project-meta-item"><strong>القطاع</strong><span>الأزياء والتجزئة</span></div>
+                    <div class="project-meta-item"><strong>المدة</strong><span>8 أسابيع</span></div>
+                    <div class="project-meta-item"><strong>سنة الإنجاز</strong><span>2024</span></div>
+                </div>
+            </div>
+
+            <div class="project-hero-img reveal-up">🛒</div>
+
+            <div class="project-layout">
+                <div class="project-content reveal-up">
+                    <h2>نظرة عامة</h2>
+                    <p>متجر إلكتروني متكامل لشركة أزياء رائدة  بنينا منصة تسوق احترافية تجمع بين الجمال البصري وسهولة
+                        الاستخدام وأعلى معايير الأداء والأمان.</p>
+
+                    <h2>التحدي</h2>
+                    <p>كان العميل يمتلك متجراً قديماً يعاني من بطء التحميل وضعف تجربة المستخدم على الجوال، مما أثر سلباً
+                        على معدلات التحويل. كانوا يحتاجون منصة حديثة تعكس هويتهم الراقية وتسهل عملية الشراء.</p>
+
+                    <h2>الحل</h2>
+                    <p>طورنا منصة تجارة إلكترونية مخصصة بالكامل باستخدام Next.js للواجهة وNode.js للخادم مع قاعدة بيانات
+                        MongoDB. صممنا واجهة مستخدم فاخرة تعكس هوية العلامة التجارية مع اهتمام خاص بتجربة الجوال.</p>
+
+                    <div class="gallery-grid">
+                        <div class="gallery-item glass-card">🎨</div>
+                        <div class="gallery-item glass-card"
+                            style="background: linear-gradient(135deg, rgba(0,102,255,0.1), rgba(0,184,255,0.1));">📱
+                        </div>
+                        <div class="gallery-item glass-card"
+                            style="background: linear-gradient(135deg, rgba(0,184,255,0.1), rgba(11,31,77,0.3));">💳
+                        </div>
+                        <div class="gallery-item glass-card"
+                            style="background: linear-gradient(135deg, rgba(11,31,77,0.3), rgba(0,102,255,0.1));">📊
+                        </div>
+                    </div>
+
+                    <h2>التقنيات المستخدمة</h2>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Next.js 14</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">Stripe</span>
+                        <span class="tech-tag">AWS S3</span>
+                        <span class="tech-tag">Redis</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+
+                    <!-- Testimonial -->
+                    <div class="glass-card" style="padding: 28px; margin-top: 32px; border-color: rgba(0,102,255,0.3);">
+                        <div class="stars" style="margin-bottom: 12px;">⭐⭐⭐⭐⭐</div>
+                        <p style="color: var(--text-secondary); font-style: italic; line-height: 1.8;">"وكالة الفردوس
+                            تجاوزت كل توقعاتنا  الموقع الجديد ضاعف مبيعاتنا ثلاث مرات في الشهر الأول! الاحترافية
+                            والجودة تفوق الوصف."</p>
+                        <div class="testimonial-author"
+                            style="margin-top: 16px; display: flex; gap: 12px; align-items: center;">
+                            <div
+                                style="width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, #0066FF, #00B8FF); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">
+                                م.ع</div>
+                            <div><strong style="font-size: 0.9rem;">محمد العبيدي</strong><span
+                                    style="display: block; color: var(--text-muted); font-size: 0.8rem;">المدير
+                                    التنفيذي</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-sidebar reveal-up">
+                    <div class="sidebar-card glass-card">
+                        <h3>النتائج المحققة</h3>
+                        <div class="result-stat"><span>زيادة في المبيعات</span><strong>+320%</strong></div>
+                        <div class="result-stat"><span>تحسين سرعة التحميل</span><strong>-65%</strong></div>
+                        <div class="result-stat"><span>معدل التحويل</span><strong>+180%</strong></div>
+                        <div class="result-stat"><span data-ar="رضا العملاء" data-en="Client Satisfaction">رضا العملاء</span><strong>4.9/5</strong></div>
+                    </div>
+                    <a href="request-project.html" class="btn-primary magnetic-btn"
+                        style="width: 100%; justify-content: center; margin-bottom: 16px;"><span>ابدأ مشروعاً
+                            مشابهاً</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="contact.html" class="btn-secondary"
+                        style="width: 100%; justify-content: center;"><span>استشر فريقنا</span></a>
+                </div>
+            </div>
+
+            <!-- Related Projects -->
+            <div style="margin-top: 80px;">
+                <div class="section-header reveal-up" style="text-align: right; margin-bottom: 32px;">
+                    <h2 class="section-title">مشاريع <span class="gradient-text">مشابهة</span></h2>
+                </div>
+                <div class="related-grid">
+                    <a href="project.html" class="related-card glass-card reveal-up">
+                        <div class="related-img"
+                            style="background: linear-gradient(135deg, rgba(0,102,255,0.15), rgba(0,184,255,0.1));">📱
+                        </div>
+                        <h4>DeliverPro App</h4>
+                        <span data-ar="تطبيق جوال" data-en="Mobile App">تطبيق جوال</span>
+                    </a>
+                    <a href="project.html" class="related-card glass-card reveal-up">
+                        <div class="related-img"
+                            style="background: linear-gradient(135deg, rgba(0,184,255,0.1), rgba(11,31,77,0.4));">⚙️
+                        </div>
+                        <h4>SmartERP System</h4>
+                        <span data-ar="نظام ويب" data-en="Web System">نظام ويب</span>
+                    </a>
+                    <a href="project.html" class="related-card glass-card reveal-up">
+                        <div class="related-img"
+                            style="background: linear-gradient(135deg, rgba(11,31,77,0.4), rgba(0,102,255,0.15));">🌐
+                        </div>
+                        <h4>Corporate Pro</h4>
+                        <span data-ar="موقع مؤسسي" data-en="Corporate Website">موقع مؤسسي</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div><div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div><div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431" target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+</body>
+
+</html>

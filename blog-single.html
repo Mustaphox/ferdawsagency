@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أفضل تقنيات تطوير المواقع في 2025 | مدونة الفردوس</title>
+    <meta name="description" content="نستعرض أحدث أطر العمل والأدوات التي تُحدث ثورة في عالم تطوير الويب في 2025." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .article-layout {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .article-content {}
+
+        .article-hero-img {
+            height: 400px;
+            border-radius: var(--radius-xl);
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.15), rgba(0, 184, 255, 0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+            margin-bottom: 40px;
+        }
+
+        .article-meta {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+            font-size: 0.875rem;
+            margin-bottom: 28px;
+        }
+
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .article-body h2 {
+            font-size: 1.4rem;
+            margin: 32px 0 12px;
+        }
+
+        .article-body h3 {
+            font-size: 1.1rem;
+            margin: 24px 0 10px;
+            color: var(--secondary);
+        }
+
+        .article-body p {
+            color: var(--text-secondary);
+            line-height: 1.9;
+            margin-bottom: 16px;
+        }
+
+        .article-body ul {
+            margin: 0 0 16px;
+        }
+
+        .article-body ul li {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            padding-right: 16px;
+            position: relative;
+        }
+
+        .article-body ul li::before {
+            content: '';
+            color: var(--primary);
+            position: absolute;
+            right: 0;
+        }
+
+        .article-sidebar {
+            position: sticky;
+            top: 110px;
+        }
+
+        .toc {
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+
+        .toc h3 {
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+            color: var(--primary);
+        }
+
+        .toc ul {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .toc ul a {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            transition: color 0.2s;
+        }
+
+        .toc ul a:hover {
+            color: var(--primary);
+        }
+
+        .author-card {
+            padding: 24px;
+            text-align: center;
+        }
+
+        .author-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #0066FF, #00B8FF);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 12px;
+        }
+
+        .author-card h4 {
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .author-card p {
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        .related-posts {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .related-post {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .rel-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, rgba(0, 102, 255, 0.15), rgba(0, 184, 255, 0.1));
+        }
+
+        .related-post h4 {
+            font-size: 0.85rem;
+            margin-bottom: 4px;
+        }
+
+        .related-post span {
+            color: var(--text-muted);
+            font-size: 0.78rem;
+        }
+
+        @media (max-width: 1000px) {
+            .article-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .article-sidebar {
+                position: static;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="blog.html" class="nav-link active" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span
+                        class="theme-icon">☀️</span></button><a href="request-project.html"
+                    class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <div class="container" style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 100px;">
+            <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><a
+                    href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a><span></span><span>أفضل تقنيات تطوير المواقع في 2025</span></div>
+
+            <div style="margin-top: 32px; margin-bottom: 32px; max-width: 800px;">
+                <span class="article-category"
+                    style="display: inline-block; padding: 4px 12px; background: var(--primary); color: white; border-radius: 20px; font-size: 0.75rem; font-weight: 700; margin-bottom: 16px;">💻
+                    تطوير الويب</span>
+                <h1 class="reveal-up"
+                    style="font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.25; margin-bottom: 16px;">أفضل تقنيات
+                    تطوير المواقع في <span class="gradient-text">2025</span>  دليل شامل</h1>
+                <div class="article-meta reveal-up">
+                    <span>📅 5 يوليو 2025</span>
+                    <span>⏱ 8 دقائق قراءة</span>
+                    <span>👤 فريق الفردوس</span>
+                    <span>👁 2.4k مشاهدة</span>
+                </div>
+            </div>
+
+            <div class="article-layout">
+                <div class="article-content">
+                    <div class="article-hero-img reveal-up">📝</div>
+
+                    <div class="article-body reveal-up">
+                        <p>يشهد عالم تطوير الويب تحولات جذرية في 2025  تقنيات جديدة، أطر عمل متطورة، وأدوات تُعيد تعريف
+                            طريقة بناء المواقع والتطبيقات. في هذا المقال الشامل، نستعرض أبرز التقنيات التي يجب أن تعرفها
+                            كل مطور ووكالة رقمية.</p>
+
+                        <h2 id="frontend">أطر العمل الأمامية (Frontend Frameworks)</h2>
+                        <p>لا تزال React تهيمن على مشهد تطوير الواجهات الأمامية، لكن المنافسة تشتد بشكل ملحوظ في 2025.
+                        </p>
+
+                        <h3>React 19 & Next.js 15</h3>
+                        <p>يُعدّ React 19 قفزة نوعية في تحسين الأداء مع Server Components وميزات Concurrent Mode
+                            المحسّنة. أما Next.js 15 فقد أضاف App Router المستقر مع تحسينات جوهرية في التجميع
+                            والاستجابة.</p>
+                        <ul>
+                            <li>تحسين ملحوظ في Core Web Vitals</li>
+                            <li>Server Actions مع أمان محسّن</li>
+                            <li>Partial Prerendering للصفحات الهجينة</li>
+                            <li>Turbopack بديلاً أسرع لـ Webpack</li>
+                        </ul>
+
+                        <h3>Vue 4 & Nuxt 4</h3>
+                        <p>يواصل Vue.js تطوره مع واجهة برمجية أكثر سهولة وأداء محسّن لتطبيقات كبيرة الحجم.</p>
+
+                        <h2 id="backend">تقنيات الخادم (Backend)</h2>
+                        <p>شهد جانب الخادم في 2025 ثورة حقيقية بقيادة Bun وعودة قوية لـ Deno مع دعم npm وتقنيات Edge
+                            Computing.</p>
+
+                        <h3>Bun 2.0  الأسرع في التاريخ</h3>
+                        <p>أصبح Bun البديل الأسرع لـ Node.js مع دعم كامل وأداء يفوقه بمراحل. التوافق مع npm جعل التبني
+                            أسهل من أي وقت.</p>
+
+                        <h3>Edge Computing & Serverless</h3>
+                        <p>انتشرت بنية Edge Computing بشكل واسع مع خدمات مثل Cloudflare Workers وVercel Edge Functions،
+                            مما يتيح استجابة فائقة السرعة لمستخدمين حول العالم.</p>
+
+                        <h2 id="ai">الذكاء الاصطناعي في التطوير</h2>
+                        <p>غيّر الذكاء الاصطناعي طريقة عمل المطورين بشكل جذري في 2025:</p>
+                        <ul>
+                            <li>GitHub Copilot X يكتب أكثر من 50% من الكود في بعض المشاريع</li>
+                            <li>أدوات توليد UI مثل v0.dev وGlide</li>
+                            <li>اختبار تلقائي بالذكاء الاصطناعي</li>
+                            <li>تحسين تجربة المستخدم بناءً على بيانات الاستخدام</li>
+                        </ul>
+
+                        <h2 id="database">قواعد البيانات والبنية التحتية</h2>
+                        <p>تحولات جوهرية في إدارة البيانات مع صعود قواعد البيانات السحابية المدارة والحلول الموزعة.</p>
+
+                        <h2 id="conclusion">خلاصة</h2>
+                        <p>عالم تطوير الويب في 2025 أكثر إثارة من أي وقت مضى. الوكالات والمطورون الذين يواكبون هذه
+                            التغييرات ويتبنون التقنيات الحديثة بذكاء هم من سيتميزون ويقدمون قيمة حقيقية لعملائهم.</p>
+                        <p>في وكالة الفردوس، نلتزم باستخدام أحدث التقنيات وأكثرها ملاءمةً لكل مشروع  لضمان تقديم أفضل
+                            الحلول الرقمية لعملائنا.</p>
+                    </div>
+
+                    <!-- Share/CTA -->
+                    <div class="glass-card" style="padding: 28px; margin-top: 40px; text-align: center;">
+                        <h3 style="margin-bottom: 8px;">هل أعجبك هذا المقال؟</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">احصل على أحدث
+                            المقالات والنصائح التقنية مباشرة في بريدك</p>
+                        <form
+                            style="display: flex; gap: 0; border: 1px solid var(--border); border-radius: 30px; overflow: hidden; max-width: 400px; margin: 0 auto; background: var(--glass-bg);">
+                            <input type="email" placeholder="بريدك الإلكتروني..."
+                                style="flex: 1; padding: 12px 20px; background: transparent; border: none; outline: none; color: var(--text-primary); font-family: var(--font-ar); direction: rtl;" />
+                            <button
+                                style="padding: 12px 24px; background: linear-gradient(135deg, #0066FF, #00B8FF); border: none; cursor: pointer; color: white; font-family: var(--font-ar); font-weight: 700;">اشترك</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="article-sidebar reveal-up">
+                    <!-- Table of Contents -->
+                    <div class="toc glass-card">
+                        <h3>📋 محتويات المقال</h3>
+                        <ul>
+                            <li><a href="#frontend">أطر العمل الأمامية</a></li>
+                            <li><a href="#backend">تقنيات الخادم</a></li>
+                            <li><a href="#ai">الذكاء الاصطناعي</a></li>
+                            <li><a href="#database">قواعد البيانات</a></li>
+                            <li><a href="#conclusion">الخلاصة</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Author -->
+                    <div class="author-card glass-card">
+                        <div class="author-avatar">👨‍💻</div>
+                        <h4>فريق الفردوس التقني</h4>
+                        <p>خبراء في تطوير الويب والأنظمة الرقمية</p>
+                    </div>
+
+                    <!-- Related -->
+                    <div class="glass-card" style="padding: 24px;">
+                        <h3 style="font-size: 0.95rem; margin-bottom: 16px; color: var(--primary);">📚 مقالات ذات صلة
+                        </h3>
+                        <div class="related-posts">
+                            <a href="blog-single.html" class="related-post">
+                                <div class="rel-img">🔍</div>
+                                <div>
+                                    <h4>دليل SEO التقني 2025</h4><span>7 دقائق قراءة</span>
+                                </div>
+                            </a>
+                            <a href="blog-single.html" class="related-post">
+                                <div class="rel-img"
+                                    style="background: linear-gradient(135deg, rgba(0,184,255,0.15), rgba(0,102,255,0.1));">
+                                    📱</div>
+                                <div>
+                                    <h4>Flutter vs React Native</h4><span>8 دقائق قراءة</span>
+                                </div>
+                            </a>
+                            <a href="blog-single.html" class="related-post">
+                                <div class="rel-img"
+                                    style="background: linear-gradient(135deg, rgba(11,31,77,0.4), rgba(0,102,255,0.15));">
+                                    🎨</div>
+                                <div>
+                                    <h4>مبادئ تصميم UX</h4><span>5 دقائق قراءة</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <div class="glass-card"
+                        style="padding: 24px; text-align: center; border-color: rgba(0,102,255,0.3);">
+                        <p style="font-size: 1.2rem; margin-bottom: 8px;">🚀</p>
+                        <h3 style="font-size: 0.95rem; margin-bottom: 8px;">لديك مشروع رقمي؟</h3>
+                        <p style="color: var(--text-muted); font-size: 0.82rem; margin-bottom: 16px;">نساعدك في تحويل
+                            فكرتك إلى واقع</p>
+                        <a href="request-project.html" class="btn-primary magnetic-btn"
+                            style="display: flex; font-size: 0.85rem;"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div><div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div><div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431" target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+</body>
+
+</html>

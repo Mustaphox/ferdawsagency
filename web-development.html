@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تطوير المواقع | وكالة الفردوس</title>
+    <meta name="description" content="خدمة تطوير المواقع الاحترافية  وكالة الفردوس تبني مواقع سريعة وجميلة وآمنة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .feature-card {
+            padding: 32px;
+            text-align: center;
+        }
+
+        .feature-card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .feature-card h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+            line-height: 1.7;
+        }
+
+        .service-types {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .service-type-card {
+            padding: 32px;
+        }
+
+        .service-type-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+
+        .service-type-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
+
+        .service-type-card ul li {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-bottom: 6px;
+        }
+
+        .service-type-card ul li::before {
+            content: '✓ ';
+            color: var(--primary);
+        }
+
+        @media (max-width: 900px) {
+            .features-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .service-types {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li class="has-mega-menu"><a href="services.html" class="nav-link active"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow"></span></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid"><a href="web-development.html" class="mega-item"><span
+                                    class="mega-icon">🌐</span>
+                                <div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</strong></div>
+                            </a><a href="ecommerce.html" class="mega-item"><span class="mega-icon">🛒</span>
+                                <div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</strong></div>
+                            </a><a href="mobile-apps.html" class="mega-item"><span class="mega-icon">📱</span>
+                                <div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong></div>
+                            </a><a href="web-apps.html" class="mega-item"><span class="mega-icon">⚙️</span>
+                                <div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong></div>
+                            </a><a href="ui-ux.html" class="mega-item"><span class="mega-icon">🎨</span>
+                                <div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong></div>
+                            </a><a href="seo.html" class="mega-item"><span class="mega-icon">🔍</span>
+                                <div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong></div>
+                            </a><a href="hosting.html" class="mega-item"><span class="mega-icon">☁️</span>
+                                <div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</strong></div>
+                            </a></div>
+                    </div>
+                </li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span
+                        class="theme-icon">☀️</span></button><a href="request-project.html"
+                    class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <div class="mesh-gradient"></div>
+                <div class="grid-bg"></div>
+            </div>
+            <div class="container"
+                style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 80px; position: relative; z-index: 2;">
+                <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><a
+                        href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a><span></span><span data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</span></div>
+                <div class="page-hero-content">
+                    <span class="section-badge reveal-up">🌐 تطوير المواقع</span>
+                    <h1 class="reveal-up">مواقع احترافية <span class="gradient-text">تصنع الفارق</span></h1>
+                    <p class="reveal-up">نبني مواقع ويب استثنائية بأحدث التقنيات  سريعة، آمنة، جذابة، ومتوافقة مع
+                        محركات البحث لتحقيق أهدافك التجارية</p>
+                    <div class="reveal-up" style="margin-top: 28px; display: flex; gap: 16px; flex-wrap: wrap;">
+                        <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="portfolio.html" class="btn-secondary"><span>مشاهدة الأعمال</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">أنواع المواقع</span>
+                    <h2 class="section-title">نطور <span class="gradient-text">كل أنواع المواقع</span></h2>
+                </div>
+                <div class="service-types">
+                    <div class="service-type-card glass-card reveal-up">
+                        <p style="font-size: 2rem; margin-bottom: 12px;">🏠</p>
+                        <h3>Landing Pages</h3>
+                        <p>صفحات هبوط عالية التحويل تحول الزوار إلى عملاء بتصاميم مدروسة</p>
+                        <ul>
+                            <li>تصميم مخصص</li>
+                            <li>سرعة تحميل فائقة</li>
+                            <li>CTA محسّنة</li>
+                            <li>A/B Testing جاهز</li>
+                        </ul>
+                    </div>
+                    <div class="service-type-card glass-card reveal-up">
+                        <p style="font-size: 2rem; margin-bottom: 12px;">🏢</p>
+                        <h3>Corporate Websites</h3>
+                        <p>مواقع مؤسسية احترافية تعكس هوية شركتك وتبني الثقة مع العملاء</p>
+                        <ul>
+                            <li>تعدد الصفحات</li>
+                            <li>قاعدة محتوى قوية</li>
+                            <li>CMS متكامل</li>
+                            <li>نظام أخبار ومدونة</li>
+                        </ul>
+                    </div>
+                    <div class="service-type-card glass-card reveal-up">
+                        <p style="font-size: 2rem; margin-bottom: 12px;">💼</p>
+                        <h3>Portfolio Sites</h3>
+                        <p>مواقع إبداعية لعرض أعمالك ومشاريعك بأسلوب يترك انطباعاً لا يُنسى</p>
+                        <ul>
+                            <li>تصاميم مبتكرة</li>
+                            <li>عرض الأعمال بتأثيرات</li>
+                            <li>نموذج تواصل</li>
+                            <li>SEO محسّن</li>
+                        </ul>
+                    </div>
+                    <div class="service-type-card glass-card reveal-up">
+                        <p style="font-size: 2rem; margin-bottom: 12px;">📰</p>
+                        <h3>News & Blogs</h3>
+                        <p>منصات إعلامية ومدونات متكاملة بأنظمة إدارة محتوى قوية وسهلة الاستخدام</p>
+                        <ul>
+                            <li>نظام تحرير متقدم</li>
+                            <li>تصنيفات ووسوم</li>
+                            <li>نظام تعليقات</li>
+                            <li>SEO متخصص</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="background: var(--bg-dark-2);">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">مميزاتنا</span>
+                    <h2 class="section-title">لماذا تختار <span class="gradient-text">خدمتنا؟</span></h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">⚡</span>
+                        <h3>سرعة استثنائية</h3>
+                        <p>نبني مواقع تُحقق 95+ في PageSpeed وتتفوق على المنافسين في الأداء</p>
+                    </div>
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">🔒</span>
+                        <h3>أمان متقدم</h3>
+                        <p>شهادات SSL، حماية من الهجمات، ونسخ احتياطية يومية لموقعك</p>
+                    </div>
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">📱</span>
+                        <h3>تجاوب كامل</h3>
+                        <p>موقعك يبدو مثالياً على كل الأجهزة  جوال، تابلت، وسطح المكتب</p>
+                    </div>
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">🔍</span>
+                        <h3>SEO من اليوم الأول</h3>
+                        <p>بنية تقنية سليمة تضمن فهرسة موقعك بشكل صحيح من اليوم الأول</p>
+                    </div>
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">🎨</span>
+                        <h3>تصميم مخصص</h3>
+                        <p>لا قوالب جاهزة  كل موقع نبنيه هو تصميم فريد يعكس هويتك</p>
+                    </div>
+                    <div class="feature-card glass-card reveal-up"><span class="feature-card-icon">🛠️</span>
+                        <h3>دعم مستمر</h3>
+                        <p>فريقنا متاح دائماً لأي تعديل أو تحديث بعد إطلاق موقعك</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">العملية</span>
+                    <h2 class="section-title">كيف نبني <span class="gradient-text">موقعك؟</span></h2>
+                </div>
+                <div class="process-timeline">
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">01</div>
+                        <div class="step-content glass-card">
+                            <h3>الاكتشاف</h3>
+                            <p>نفهم أهدافك وجمهورك المستهدف ونضع الاستراتيجية</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">02</div>
+                        <div class="step-content glass-card">
+                            <h3 data-ar="التصميم" data-en="Design">التصميم</h3>
+                            <p>نصمم واجهة مستخدم احترافية ونعرضها للمراجعة</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">03</div>
+                        <div class="step-content glass-card">
+                            <h3>التطوير</h3>
+                            <p>نبرمج الموقع بأعلى معايير الجودة والأداء</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">04</div>
+                        <div class="step-content glass-card">
+                            <h3>الإطلاق</h3>
+                            <p>نختبر ونطلق موقعك ونؤمن دعماً كاملاً</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" style="background: var(--bg-dark-2);">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">أسئلة شائعة</span>
+                    <h2 class="section-title">أسئلة عن <span class="gradient-text" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</span></h2>
+                </div>
+                <div class="faq-list" style="max-width: 800px; margin: 0 auto;">
+                    <div class="faq-item reveal-up"><button class="faq-question">كم يستغرق بناء موقع احترافي؟<span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>الموقع البسيط يستغرق 2-3 أسابيع، المتوسط 3-6 أسابيع، والمعقد 6-12 أسبوع. يعتمد على عدد
+                                الصفحات ومستوى التخصيص.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up"><button class="faq-question">هل يمكنني تعديل موقعي بنفسي؟<span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>نعم، نزودك بلوحة تحكم سهلة الاستخدام لإدارة المحتوى بدون خبرة تقنية. ونقدم تدريباً
+                                مجانياً على استخدامها.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up"><button class="faq-question">هل الموقع محسّن لمحركات البحث؟<span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>نعم، نطبق معايير SEO التقنية من اليوم الأول  سرعة تحميل، بنية URL منطقية، Schema Markup،
+                                وملفات sitemap وrobots.txt.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <span class="section-badge">ابدأ اليوم</span>
+                    <h2 class="cta-title">جاهز لبناء <span class="gradient-text">موقعك الاحترافي؟</span></h2>
+                    <p class="cta-desc">تواصل معنا الآن واحصل على استشارة مجانية وعرض سعر مخصص</p>
+                    <div class="cta-buttons">
+                        <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك الآن" data-en="Start Your Project Now">ابدأ مشروعك الآن</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="pricing.html" class="btn-secondary"><span>عرض الأسعار</span></a>
+                    </div>
+                    <div class="cta-features"><span>✓ استشارة مجانية</span><span>✓ عرض سعر خلال 24 ساعة</span><span>✓
+                            ضمان الجودة</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                            <li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div><div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div><div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431" target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+</body>
+
+</html>

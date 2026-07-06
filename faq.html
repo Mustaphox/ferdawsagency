@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأسئلة الشائعة | وكالة الفردوس Ferdaws Agency</title>
+    <meta name="description" content="الأسئلة الشائعة حول خدمات وكالة الفردوس  إجابات واضحة وشاملة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .faq-section-wrap {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-category-label {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin: 48px 0 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .faq-category-label span {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: rgba(0, 102, 255, 0.1);
+            border: 1px solid rgba(0, 102, 255, 0.2);
+            border-radius: 10px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li class="has-mega-menu"><a href="services.html" class="nav-link"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow"></span></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid"><a href="web-development.html" class="mega-item"><span
+                                    class="mega-icon">🌐</span>
+                                <div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</strong>
+                                </div>
+                            </a><a href="ecommerce.html" class="mega-item"><span class="mega-icon">🛒</span>
+                                <div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة
+                                        الإلكترونية</strong></div>
+                            </a><a href="mobile-apps.html" class="mega-item"><span class="mega-icon">📱</span>
+                                <div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong>
+                                </div>
+                            </a><a href="web-apps.html" class="mega-item"><span class="mega-icon">⚙️</span>
+                                <div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong>
+                                </div>
+                            </a><a href="ui-ux.html" class="mega-item"><span class="mega-icon">🎨</span>
+                                <div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong></div>
+                            </a><a href="seo.html" class="mega-item"><span class="mega-icon">🔍</span>
+                                <div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong></div>
+                            </a><a href="hosting.html" class="mega-item"><span class="mega-icon">☁️</span>
+                                <div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة
+                                        والصيانة</strong></div>
+                            </a></div>
+                    </div>
+                </li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="blog.html" class="nav-link" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="faq.html" class="nav-link active" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                </li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span class="theme-icon">☀️</span></button><a
+                    href="request-project.html" class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك"
+                        data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="faq.html" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك"
+                        data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <div class="mesh-gradient"></div>
+                <div class="grid-bg"></div>
+            </div>
+            <div class="container"
+                style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 80px; position: relative; z-index: 2;">
+                <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية"
+                        data-en="Home">الرئيسية</a><span></span><span>الأسئلة
+                        الشائعة</span></div>
+                <div class="page-hero-content" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <span class="section-badge reveal-up" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</span>
+                    <h1 class="reveal-up">كل ما تريد <span class="gradient-text">معرفته</span></h1>
+                    <p class="reveal-up">وجدنا إجابات لأكثر الأسئلة شيوعاً وإذا لم تجد إجابتك فتواصل معنا مباشرة</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="faq-section-wrap">
+                    <!-- General -->
+                    <div class="faq-category-label reveal-up"><span>💡</span>أسئلة عامة</div>
+                    <div class="faq-list">
+                        <div class="faq-item reveal-up"><button class="faq-question">ما هي وكالة الفردوس وماذا
+                                تقدم؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>وكالة الفردوس هي وكالة رقمية متكاملة متخصصة في تطوير المواقع والتطبيقات والأنظمة
+                                    الرقمية. نقدم خدمات شاملة من التصميم إلى التطوير والتسويق الرقمي لمساعدة الأعمال على
+                                    النمو في العصر الرقمي.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">كم من الوقت يستغرق تطوير
+                                المشروع؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>يعتمد الوقت على طبيعة المشروع وتعقيده. الموقع البسيط يستغرق 2-4 أسابيع، المتجر
+                                    الإلكتروني 4-8 أسابيع، التطبيق 8-16 أسبوع. نحدد الجدول الزمني الدقيق بعد مناقشة
+                                    متطلباتك.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">هل تعملون مع العملاء خارج المملكة
+                                العربية السعودية؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نعم، نعمل مع عملاء من جميع أنحاء العالم العربي والعالم. عملنا رقمي بطبيعته ويمكننا
+                                    التعاون عن بُعد بسهولة تامة.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">ما هي مراحل تنفيذ المشروع؟<span
+                                    class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نتبع منهجية واضحة: الاستشارة والتخطيط ← التصميم والنموذج الأولي ← التطوير والبرمجة ←
+                                    الاختبار والمراجعة ← الإطلاق والدعم. نوفر تحديثات منتظمة في كل مرحلة.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pricing -->
+                    <div class="faq-category-label reveal-up"><span>💰</span>أسئلة عن الأسعار</div>
+                    <div class="faq-list">
+                        <div class="faq-item reveal-up"><button class="faq-question">ما هي تكلفة تطوير الموقع
+                                الإلكتروني؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p data-ar="تبدأ أسعارنا من $400 للمواقع البسيطة وتصل لـ $50,000+ للمشاريع المعقدة. يعتمد السعر على الحجم والميزات والتقنيات المستخدمة. نقدم عروض أسعار مجانية ومفصلة لكل مشروع."
+                                    data-en="Our prices start from $400 for simple websites, reaching $50,000+ for complex projects depending on scope. We provide free detailed quotes for every project.">
+                                    تبدأ أسعارنا من $400 للمواقع البسيطة وتصل لـ $50,000+ للمشاريع المعقدة. يعتمد السعر
+                                    على الحجم والميزات والتقنيات المستخدمة. نقدم عروض أسعار مجانية ومفصلة لكل مشروع.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">هل يمكن تقسيط المدفوعات؟<span
+                                    class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نعم، نقدم نظام دفع مرن: 30% عند البدء، 40% عند منتصف المشروع، 30% عند التسليم.
+                                    للمشاريع الكبيرة يمكننا ترتيب جداول دفع مخصصة.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">هل هناك رسوم صيانة شهرية؟<span
+                                    class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>خطط الصيانة الشهرية اختيارية وتبدأ من $99/شهر. تشمل التحديثات الأمنية، النسخ
+                                    الاحتياطية، مراقبة الأداء، والدعم التقني. يمكنك الاختيار بين خطط متعددة تناسب
+                                    احتياجاتك.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Technical -->
+                    <div class="faq-category-label reveal-up"><span>⚙️</span>أسئلة تقنية</div>
+                    <div class="faq-list">
+                        <div class="faq-item reveal-up"><button class="faq-question">ما التقنيات التي تستخدمونها؟<span
+                                    class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نستخدم أحدث التقنيات: React, Next.js, Vue.js, Node.js للويب Flutter وReact Native
+                                    للتطبيقات Python وLaravel للخادم AWS وDigital Ocean للاستضافة. نختار التقنية
+                                    الأنسب لكل مشروع.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">هل ستمتلك الكود المصدري
+                                لمشروعك؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نعم، بعد اكتمال الدفع تمتلك الكود المصدري بالكامل وجميع ملفات المشروع. نوفر توثيقاً
+                                    تقنياً شاملاً لتسهيل إدارة المشروع مستقبلاً.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">هل مواقعكم متوافقة مع محركات
+                                البحث؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نعم، نبني جميع مشاريعنا وفق أفضل معايير SEO من اليوم الأول سرعة تحميل عالية، بنية
+                                    تقنية صحيحة، محتوى منظم، وتوافق كامل مع اشتراطات جوجل.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Support -->
+                    <div class="faq-category-label reveal-up"><span>🛡️</span>أسئلة عن الدعم</div>
+                    <div class="faq-list">
+                        <div class="faq-item reveal-up"><button class="faq-question">ما هي فترة الضمان بعد إطلاق
+                                المشروع؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>نوفر ضمان 30 يوماً مجانياً بعد الإطلاق لإصلاح أي أخطاء غير متوقعة. بعد ذلك تتوفر خطط
+                                    دعم وصيانة شهرية بأسعار تنافسية.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item reveal-up"><button class="faq-question">ما مدى سرعة استجابة فريق
+                                الدعم؟<span class="faq-icon">+</span></button>
+                            <div class="faq-answer">
+                                <p>فريق دعمنا متاح من الأحد إلى الخميس من 9 صباحاً حتى 6 مساءً. الردود خلال ساعتين
+                                    للعملاء النشطين. وللحالات الطارئة نوفر دعماً على مدار الساعة.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-cta reveal-up">
+                        <p style="color: var(--text-secondary); margin-bottom: 16px;" data-ar="لم تجد إجابة لسؤالك?"
+                            data-en="Didn't find your answer?">لم تجد إجابة لسؤالك?</p>
+                        <a href="contact.html" class="btn-primary magnetic-btn"><span data-ar="تواصل معنا مباشرة"
+                                data-en="Contact Us Directly">تواصل معنا مباشرة</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <h2 class="cta-title"><span data-ar="جاهز " data-en="Ready ">جاهز </span><span class="gradient-text"
+                            data-ar="للبدء؟" data-en="To Start?" data-ar="للبدء؟" data-en="To Start?">للبدء؟</span></h2>
+                    <div class="cta-buttons"><a href="request-project.html" class="btn-primary magnetic-btn"><span>ابدأ
+                                مشروعك</span>
+                            <div class="btn-glow"></div>
+                        </a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية"
+                            data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية
+                            استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير
+                                    المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة
+                                    الإلكترونية</a></li>
+                            <li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات
+                                    الجوال</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                            <li><a href="faq.html" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div>
+                            <div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div>
+                            <div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431"
+                                    target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+</body>
+
+</html>

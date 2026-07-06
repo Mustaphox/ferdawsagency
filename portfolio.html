@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أعمالنا | وكالة الفردوس Ferdaws Agency</title>
+    <meta name="description" content="استعرض مشاريع وأعمال وكالة الفردوس  مواقع، متاجر، تطبيقات، ولوحات تحكم." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .portfolio-filter-bar {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+
+        .filter-btn {
+            padding: 10px 22px;
+            background: var(--glass-bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-full);
+            color: var(--text-secondary);
+            font-family: var(--font-ar);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+        }
+
+        .portfolio-full-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .pf-card {
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .pf-img {
+            height: 240px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pf-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(2, 8, 23, 0.88);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .pf-card:hover .pf-overlay {
+            opacity: 1;
+        }
+
+        .pf-overlay a {
+            padding: 10px 24px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: var(--radius-full);
+            font-weight: 700;
+            font-size: 0.875rem;
+        }
+
+        .pf-placeholder {
+            text-align: center;
+        }
+
+        .pf-placeholder span {
+            font-size: 3.5rem;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .pf-placeholder p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .pf-body {
+            padding: 24px;
+        }
+
+        .pf-tag {
+            display: inline-block;
+            padding: 3px 10px;
+            background: rgba(0, 102, 255, 0.1);
+            border: 1px solid rgba(0, 102, 255, 0.2);
+            border-radius: var(--radius-full);
+            color: var(--secondary);
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .pf-body h3 {
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+
+        .pf-body p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 900px) {
+            .portfolio-full-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .portfolio-full-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li class="has-mega-menu"><a href="services.html" class="nav-link"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow"></span></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid"><a href="web-development.html" class="mega-item"><span
+                                    class="mega-icon">🌐</span>
+                                <div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</strong><small data-ar="مواقع احترافية وسريعة" data-en="Professional & fast websites">مواقع احترافية وسريعة</small></div>
+                            </a><a href="ecommerce.html" class="mega-item"><span class="mega-icon">🛒</span>
+                                <div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</strong><small data-ar="متاجر رقمية متكاملة" data-en="Full-featured online stores">متاجر رقمية متكاملة</small></div>
+                            </a><a href="mobile-apps.html" class="mega-item"><span class="mega-icon">📱</span>
+                                <div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong><small>iOS & Android & Flutter</small></div>
+                            </a><a href="web-apps.html" class="mega-item"><span class="mega-icon">⚙️</span>
+                                <div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong><small>ERP & CRM & لوحات تحكم</small></div>
+                            </a><a href="ui-ux.html" class="mega-item"><span class="mega-icon">🎨</span>
+                                <div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong><small data-ar="تجارب مستخدم استثنائية" data-en="Outstanding user experiences">تجارب مستخدم استثنائية</small></div>
+                            </a><a href="seo.html" class="mega-item"><span class="mega-icon">🔍</span>
+                                <div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong><small data-ar="تصدّر نتائج البحث" data-en="Top search engine rankings">تصدّر نتائج البحث</small></div>
+                            </a><a href="hosting.html" class="mega-item"><span class="mega-icon">☁️</span>
+                                <div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</strong><small data-ar="أداء مستمر وأمان عالي" data-en="Continuous performance & security">أداء مستمر وأمان عالي</small></div>
+                            </a></div>
+                    </div>
+                </li>
+                <li><a href="portfolio.html" class="nav-link active" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="blog.html" class="nav-link" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="faq.html" class="nav-link" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span
+                        class="theme-icon">☀️</span></button><a href="request-project.html"
+                    class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <div class="mesh-gradient"></div>
+                <div class="grid-bg"></div>
+            </div>
+            <div class="container"
+                style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 80px; position: relative; z-index: 2;">
+                <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><span data-ar="أعمالنا" data-en="Portfolio">أعمالنا</span>
+                </div>
+                <div class="page-hero-content">
+                    <span class="section-badge reveal-up" data-ar="مشاريعنا" data-en="Our Projects">مشاريعنا</span>
+                    <h1 class="reveal-up"><span data-ar="أعمال تتحدث " data-en="Work That Speaks ">أعمال تتحدث </span><span class="gradient-text" data-ar="عن نفسها" data-en="For Themselves" data-ar="عن نفسها" data-en="For Themselves">عن نفسها</span></h1>
+                    <p class="reveal-up">نماذج من مشاريعنا المنجزة التي حققت نتائج استثنائية لعملائنا في مختلف القطاعات
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="portfolio-filter-bar reveal-up">
+                    <button class="filter-btn active" data-ar="الكل" data-en="All">الكل</button>
+                    <button class="filter-btn" data-ar="مواقع" data-en="Websites">مواقع</button>
+                    <button class="filter-btn" data-ar="متاجر" data-en="Stores">متاجر</button>
+                    <button class="filter-btn" data-ar="تطبيقات" data-en="Apps">تطبيقات</button>
+                    <button class="filter-btn" data-ar="لوحات تحكم" data-en="Dashboards">لوحات تحكم</button>
+                    <button class="filter-btn">SaaS</button>
+                </div>
+
+                <div class="portfolio-full-grid" id="portfolio-grid">
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/atyaf aoud.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="متجر إلكتروني" data-en="E-Commerce Store">متجر إلكتروني</span>
+                            <h3 data-ar="أطياف العود" data-en="Atyaf Al-Oud">أطياف العود</h3>
+                            <p data-ar="متجر عطور رقمي متكامل يوفر تجربة تسوق إلكترونية فاخرة لعملاء النخبة." data-en="A premium online perfume store offering a luxury shopping experience for elite clients.">متجر عطور رقمي متكامل يوفر تجربة تسوق إلكترونية فاخرة لعملاء النخبة.</p>
+                        </div>
+                    </div>
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/asia buildings.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="موقع مؤسسي" data-en="Corporate Website">موقع مؤسسي</span>
+                            <h3 data-ar="مجموعة آسيا للمباني" data-en="Asia Buildings Group">مجموعة آسيا للمباني</h3>
+                            <p data-ar="موقع تعريفي احترافي لشركة مقاولات وبناء، يعكس الثقة والموثوقية." data-en="A professional corporate website for a construction company, reflecting trust and reliability.">موقع تعريفي احترافي لشركة مقاولات وبناء، يعكس الثقة والموثوقية.</p>
+                        </div>
+                    </div>
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/asfaraljana.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="موقع خدمات السياحة" data-en="Travel Services Website">موقع خدمات السياحة</span>
+                            <h3 data-ar="أسفار الجنة" data-en="Al-Janna Travel">أسفار الجنة</h3>
+                            <p data-ar="منصة إلكترونية رائدة لحجوزات السفر والسياحة وتنسيق الرحلات." data-en="A leading online platform for travel bookings, tourism, and trip coordination.">منصة إلكترونية رائدة لحجوزات السفر والسياحة وتنسيق الرحلات.</p>
+                        </div>
+                    </div>
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/fils.png') center/cover no-repeat; background-position: top; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="منصة ويب (SaaS)" data-en="Web Platform (SaaS)">منصة ويب (SaaS)</span>
+                            <h3 data-ar="نظام Fils المالي" data-en="Fils Financial System">نظام Fils المالي</h3>
+                            <p>نظام محاسبي وإداري متطور السحابية للمؤسسات والشركات الناشئة.</p>
+                        </div>
+                    </div>
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/sunboy.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="تطبيق تجاري" data-en="Business Application">تطبيق تجاري</span>
+                            <h3>Sunboy</h3>
+                            <p data-ar="منصة تجارية إلكترونية لتوريد معدات التقنية والأنظمة الذكية." data-en="An e-commerce platform for supplying tech equipment and smart systems.">منصة تجارية إلكترونية لتوريد معدات التقنية والأنظمة الذكية.</p>
+                        </div>
+                    </div>
+                    <div class="pf-card glass-card reveal-up">
+                        <div class="pf-img"
+                            style="background: url('images project/vision point.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                            <div class="pf-overlay"><a href="project.html" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a></div>
+                        </div>
+                        <div class="pf-body"><span class="pf-tag" data-ar="موقع لوكالة تصميم" data-en="Design Agency Website">موقع لوكالة تصميم</span>
+                            <h3>Vision Point</h3>
+                            <p data-ar="موقع إلكتروني ذو طابع إبداعي حديث لوكالة استشارات ותصميم." data-en="A modern creative website for a design and consulting agency.">موقع إلكتروني ذو طابع إبداعي حديث لوكالة استشارات ותصميم.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-cta reveal-up" style="margin-top: 48px;">
+                    <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك معنا" data-en="Start Your Project With Us">ابدأ مشروعك معنا</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <span class="section-badge" data-ar="مشروعك التالي" data-en="Your Next Project">مشروعك التالي</span>
+                    <h2 class="cta-title"><span data-ar="لنبني معاً " data-en="Let\'s Build Together ">لنبني معاً </span><span class="gradient-text" data-ar="مشروعك الرقمي" data-en="Your Digital Project" data-ar="مشروعك الرقمي" data-en="Your Digital Project">مشروعك الرقمي</span></h2>
+                    <div class="cta-buttons">
+                        <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="contact.html" class="btn-secondary"><span data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                            <li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div><div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div><div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431" target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+    <script>
+        // Filter functionality
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

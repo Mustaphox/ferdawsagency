@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>انضم إلى فريقنا | وكالة الفردوس  Careers</title>
+    <meta name="description"
+        content="انضم إلى وكالة الفردوس  نحن نبحث عن المواهب المبدعة للانضمام إلى فريقنا الرائد." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .culture-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .culture-card {
+            padding: 28px;
+            text-align: center;
+        }
+
+        .culture-card span {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .culture-card h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        .culture-card p {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .benefit-item {
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+            padding: 20px;
+        }
+
+        .benefit-icon {
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-item h4 {
+            font-size: 0.9rem;
+            margin-bottom: 4px;
+        }
+
+        .benefit-item p {
+            color: var(--text-secondary);
+            font-size: 0.82rem;
+        }
+
+        .jobs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .job-card {
+            padding: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .job-info h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+
+        .job-meta {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .job-tag {
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .job-tag.type {
+            background: rgba(0, 102, 255, 0.1);
+            color: var(--primary);
+        }
+
+        .job-tag.dept {
+            background: rgba(0, 184, 255, 0.1);
+            color: var(--secondary);
+        }
+
+        .apply-form {
+            padding: 40px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            padding: 12px 16px;
+            background: rgba(0, 102, 255, 0.04);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            color: var(--text-primary);
+            font-family: var(--font-ar);
+            font-size: 0.9rem;
+            outline: none;
+            transition: var(--transition);
+            direction: rtl;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .upload-btn {
+            border: 2px dashed var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .upload-btn:hover {
+            border-color: var(--primary);
+            background: rgba(0, 102, 255, 0.04);
+        }
+
+        @media (max-width: 900px) {
+            .culture-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .job-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .culture-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" class="nav-link" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span
+                        class="theme-icon">☀️</span></button><a href="request-project.html"
+                    class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <div class="mesh-gradient"></div>
+                <div class="grid-bg"></div>
+            </div>
+            <div class="container"
+                style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 80px; position: relative; z-index: 2;">
+                <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><span data-ar="وظائف" data-en="Careers">وظائف</span>
+                </div>
+                <div class="page-hero-content">
+                    <span class="section-badge reveal-up">انضم إلينا</span>
+                    <h1 class="reveal-up">كن جزءاً من <span class="gradient-text">فريق الفردوس</span></h1>
+                    <p class="reveal-up">نبحث عن المواهب الاستثنائية التي تحب التقنية والابتكار وتريد صنع أثر حقيقي في
+                        عالم التقنية</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Culture -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">ثقافتنا</span>
+                    <h2 class="section-title">لماذا تعمل <span class="gradient-text">معنا؟</span></h2>
+                </div>
+                <div class="culture-grid">
+                    <div class="culture-card glass-card reveal-up"><span>🚀</span>
+                        <h3 data-ar="نمو مهني مستمر" data-en="Continuous professional growth">نمو مهني مستمر</h3>
+                        <p data-ar="فرص تعلم مستمرة، شهادات دولية، ومرشدون خبراء لتطوير مسارك" data-en="Continuous learning opportunities, international certificates, and expert mentors">فرص تعلم مستمرة، شهادات دولية، ومرشدون خبراء لتطوير مسارك</p>
+                    </div>
+                    <div class="culture-card glass-card reveal-up"><span>🤝</span>
+                        <h3 data-ar="بيئة تعاونية" data-en="Collaborative environment">بيئة تعاونية</h3>
+                        <p data-ar="فريق من الخبراء يعمل معاً بروح الفريق والدعم المتبادل" data-en="A team of experts working together with team spirit and mutual support">فريق من الخبراء يعمل معاً بروح الفريق والدعم المتبادل</p>
+                    </div>
+                    <div class="culture-card glass-card reveal-up"><span>⚡</span>
+                        <h3 data-ar="مشاريع مثيرة" data-en="Exciting projects">مشاريع مثيرة</h3>
+                        <p data-ar="اعمل على مشاريع حقيقية تُحدث فرقاً لعملاء في مختلف القطاعات" data-en="Work on real projects that make a difference for clients across various sectors">اعمل على مشاريع حقيقية تُحدث فرقاً لعملاء في مختلف القطاعات</p>
+                    </div>
+                    <div class="culture-card glass-card reveal-up"><span>🌍</span>
+                        <h3 data-ar="عمل مرن" data-en="Flexible work">عمل مرن</h3>
+                        <p data-ar="نظام عمل هجين مرن يمنحك التوازن بين العمل والحياة الشخصية" data-en="Flexible hybrid work system giving you work-life balance">نظام عمل هجين مرن يمنحك التوازن بين العمل والحياة الشخصية</p>
+                    </div>
+                    <div class="culture-card glass-card reveal-up"><span>💰</span>
+                        <h3 data-ar="رواتب تنافسية" data-en="Competitive salaries">رواتب تنافسية</h3>
+                        <p data-ar="رواتب ومكافآت تنافسية تعكس قيمة مساهمتك الحقيقية" data-en="Competitive salaries and bonuses reflecting your real contribution">رواتب ومكافآت تنافسية تعكس قيمة مساهمتك الحقيقية</p>
+                    </div>
+                    <div class="culture-card glass-card reveal-up"><span>🎯</span>
+                        <h3 data-ar="هدف مشترك" data-en="Shared goal">هدف مشترك</h3>
+                        <p data-ar="نؤمن بأن عملنا يُحدث أثراً إيجابياً حقيقياً في حياة الناس" data-en="We believe our work makes a real positive impact on people's lives">نؤمن بأن عملنا يُحدث أثراً إيجابياً حقيقياً في حياة الناس</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="section" style="background: var(--bg-dark-2);">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">المزايا</span>
+                    <h2 class="section-title">ما تحصل عليه <span class="gradient-text">عند انضمامك</span></h2>
+                </div>
+                <div class="benefits-grid" style="max-width: 800px; margin: 0 auto;">
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">💻</span>
+                        <div>
+                            <h4 data-ar="أجهزة احترافية" data-en="Professional devices">أجهزة احترافية</h4>
+                            <p data-ar="جهاز كمبيوتر متطور لضمان إنتاجيتك" data-en="A high-end computer to ensure your productivity">جهاز كمبيوتر متطور لضمان إنتاجيتك</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">📚</span>
+                        <div>
+                            <h4 data-ar="ميزانية تعلم" data-en="Learning budget">ميزانية تعلم</h4>
+                            <p data-ar="$500 سنوياً للكورسات والشهادات المهنية" data-en="$500 annually for courses and professional certificates">$500 سنوياً للكورسات والشهادات المهنية</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">🏖️</span>
+                        <div>
+                            <h4 data-ar="إجازة مدفوعة" data-en="Paid leave">إجازة مدفوعة</h4>
+                            <p data-ar="21 يوم إجازة سنوية مدفوعة إضافةً للعطل الرسمية" data-en="21 days paid annual leave plus official holidays">21 يوم إجازة سنوية مدفوعة إضافةً للعطل الرسمية</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">🏥</span>
+                        <div>
+                            <h4 data-ar="تأمين صحي" data-en="Health insurance">تأمين صحي</h4>
+                            <p data-ar="تأمين صحي شامل للموظف وعائلته" data-en="Comprehensive health insurance for the employee and family">تأمين صحي شامل للموظف وعائلته</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">📈</span>
+                        <div>
+                            <h4 data-ar="حصص أرباح" data-en="Profit shares">حصص أرباح</h4>
+                            <p data-ar="مشاركة في أرباح الشركة للموظفين المتميزين" data-en="Profit sharing for outstanding employees">مشاركة في أرباح الشركة للموظفين المتميزين</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item glass-card reveal-up"><span class="benefit-icon">🎮</span>
+                        <div>
+                            <h4 data-ar="بيئة إبداعية" data-en="Creative environment">بيئة إبداعية</h4>
+                            <p data-ar="مساحة عمل حديثة تحفز الإبداع والإنتاجية" data-en="Modern workspace stimulating creativity and productivity">مساحة عمل حديثة تحفز الإبداع والإنتاجية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Open Positions -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge" data-ar="الوظائف المتاحة" data-en="Available Positions">الوظائف المتاحة</span>
+                    <h2 class="section-title">الوظائف <span class="gradient-text">المفتوحة</span></h2>
+                </div>
+                <div class="jobs-list">
+                    <div class="job-card glass-card reveal-up">
+                        <div class="job-info">
+                            <h3>Senior Full Stack Developer</h3>
+                            <div class="job-meta">
+                                <span class="job-tag type" data-ar="دوام كامل" data-en="Full Time">دوام كامل</span>
+                                <span class="job-tag dept" data-ar="هندسة برمجية" data-en="Software Engineering">هندسة برمجية</span>
+                                <span style="color: var(--text-muted); font-size: 0.8rem;">📍 الرياض / عن بُعد</span>
+                            </div>
+                        </div>
+                        <a href="#apply" class="btn-outline" data-ar="تقدم الآن" data-en="Apply Now">تقدم الآن</a>
+                    </div>
+                    <div class="job-card glass-card reveal-up">
+                        <div class="job-info">
+                            <h3>UI/UX Designer Lead</h3>
+                            <div class="job-meta">
+                                <span class="job-tag type" data-ar="دوام كامل" data-en="Full Time">دوام كامل</span>
+                                <span class="job-tag dept" data-ar="التصميم" data-en="Design">التصميم</span>
+                                <span style="color: var(--text-muted); font-size: 0.8rem;">📍 الرياض</span>
+                            </div>
+                        </div>
+                        <a href="#apply" class="btn-outline" data-ar="تقدم الآن" data-en="Apply Now">تقدم الآن</a>
+                    </div>
+                    <div class="job-card glass-card reveal-up">
+                        <div class="job-info">
+                            <h3>Mobile App Developer (Flutter)</h3>
+                            <div class="job-meta">
+                                <span class="job-tag type" data-ar="دوام كامل" data-en="Full Time">دوام كامل</span>
+                                <span class="job-tag dept" data-ar="هندسة برمجية" data-en="Software Engineering">هندسة برمجية</span>
+                                <span style="color: var(--text-muted); font-size: 0.8rem;">📍 عن بُعد</span>
+                            </div>
+                        </div>
+                        <a href="#apply" class="btn-outline" data-ar="تقدم الآن" data-en="Apply Now">تقدم الآن</a>
+                    </div>
+                    <div class="job-card glass-card reveal-up">
+                        <div class="job-info">
+                            <h3>Digital Marketing & SEO Specialist</h3>
+                            <div class="job-meta">
+                                <span class="job-tag type" data-ar="دوام كامل" data-en="Full Time">دوام كامل</span>
+                                <span class="job-tag dept" data-ar="التسويق" data-en="Marketing">التسويق</span>
+                                <span style="color: var(--text-muted); font-size: 0.8rem;">📍 الرياض / عن بُعد</span>
+                            </div>
+                        </div>
+                        <a href="#apply" class="btn-outline" data-ar="تقدم الآن" data-en="Apply Now">تقدم الآن</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Form -->
+        <section class="section" id="apply" style="background: var(--bg-dark-2);">
+            <div class="container">
+                <div class="section-header reveal-up"><span class="section-badge">قدم الآن</span>
+                    <h2 class="section-title">أرسل <span class="gradient-text">طلبك</span></h2>
+                </div>
+                <div class="apply-form glass-card reveal-up">
+                    <form id="apply-form" action="https://formspree.io/f/xvgokzgj" method="POST">
+                        <div class="form-row">
+                            <div class="form-group"><label data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label><input type="text" name="name" required
+                                    placeholder="اسمك" data-ar="اسمك" data-en="Your Name" /></div>
+                            <div class="form-group"><label data-ar="البريد الإلكتروني *" data-en="Email Address *">البريد الإلكتروني *</label><input type="email" name="email" required
+                                    placeholder="email@example.com" /></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label>رقم الهاتف *</label><input type="tel" name="phone" required
+                                    placeholder="+213665309431" /></div>
+                            <div class="form-group"><label data-ar="الوظيفة المطلوبة" data-en="Job Position">الوظيفة المطلوبة</label>
+                                <select name="role">
+                                    <option>Senior Full Stack Developer</option>
+                                    <option>UI/UX Designer Lead</option>
+                                    <option>Mobile App Developer</option>
+                                    <option>SEO Specialist</option>
+                                    <option data-ar="أخرى" data-en="Other">أخرى</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group"><label data-ar="لينك LinkedIn أو Portfolio" data-en="LinkedIn or Portfolio Link">لينك LinkedIn أو Portfolio</label><input type="url" name="portfolio"
+                                placeholder="https://..." /></div>
+                        <div class="form-group"><label data-ar="لماذا تريد الانضمام إلينا؟" data-en="Why do you want to join us?">لماذا تريد الانضمام إلينا؟</label><textarea name="message"
+                                placeholder="أخبرنا عن نفسك وما الذي يجعلك مرشحاً مميزاً..." data-ar="أخبرنا عن نفسك وما الذي يجعلك مرشحاً مميزاً..." data-en="Tell us about yourself and what makes you special..."></textarea></div>
+                        <div class="upload-btn" onclick="document.getElementById('cv-upload').click()">
+                            <p style="font-size: 1.5rem; margin-bottom: 4px;">📄</p>
+                            <p style="font-weight: 600; color: var(--text-primary);" data-ar="ارفع سيرتك الذاتية" data-en="Upload your CV">ارفع سيرتك الذاتية</p>
+                            <p style="color: var(--text-muted); font-size: 0.8rem;">PDF أو Word  5MB كحد أقصى</p>
+                            <input type="file" id="cv-upload" style="display:none" accept=".pdf,.doc,.docx" />
+                        </div>
+                        <button type="submit" class="btn-primary magnetic-btn"
+                            style="width: 100%; justify-content: center; margin-top: 20px;"><span data-ar="إرسال الطلب" data-en="Submit Request">إرسال الطلب</span>
+                            <div class="btn-glow"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <h2 class="cta-title">لديك <span class="gradient-text">استفسار؟</span></h2>
+                    <div class="cta-buttons"><a href="contact.html" class="btn-primary magnetic-btn"><span>تواصل
+                                معنا</span>
+                            <div class="btn-glow"></div>
+                        </a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="careers.html" data-ar="وظائف" data-en="Careers">وظائف</a></li>
+                            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+    <script>
+        document.getElementById('apply-form')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const form = this;
+            const btn = form.querySelector('button span');
+            const originalText = btn.textContent;
+            btn.textContent = 'جاري الإرسال...';
+            
+            const formData = {};
+            new FormData(form).forEach((value, key) => formData[key] = value);
+            
+            fetch(form.action, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            })
+            .then(res => {
+                if (res.ok) {
+                    btn.textContent = '✓ تم إرسال طلبك بنجاح!';
+                    form.reset();
+                } else {
+                    btn.textContent = '❌ حدث خطأ، حاول مجدداً';
+                }
+                setTimeout(() => { btn.textContent = originalText; }, 4000);
+            })
+            .catch(err => {
+                btn.textContent = '❌ حدث خطأ، حاول مجدداً';
+                setTimeout(() => { btn.textContent = originalText; }, 4000);
+            });
+        });
+    </script>
+</body>
+
+</html>

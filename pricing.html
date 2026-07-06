@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأسعار | وكالة الفردوس Ferdaws Agency</title>
+    <meta name="description" content="خطط وأسعار وكالة الفردوس  اختر الخطة المناسبة لمشروعك الرقمي." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <style>
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            padding: 40px 32px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .pricing-card.featured {
+            border-color: rgba(0, 102, 255, 0.5);
+            box-shadow: var(--shadow-glow);
+            transform: scale(1.04);
+        }
+
+        .pricing-card.featured::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top, rgba(0, 102, 255, 0.08), transparent 70%);
+            pointer-events: none;
+        }
+
+        .plan-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .plan-price {
+            margin: 20px 0;
+        }
+
+        .plan-price .amount {
+            font-size: 3rem;
+            font-weight: 900;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-family: var(--font-en);
+        }
+
+        .plan-price .currency {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-left: 4px;
+        }
+
+        .plan-price .period {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .plan-desc {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 28px;
+        }
+
+        .plan-features {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 32px;
+            text-align: right;
+        }
+
+        .plan-feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .plan-feature .check {
+            color: #22c55e;
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+
+        .plan-feature .cross {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            flex-shrink: 0;
+        }
+
+        .plan-feature.disabled {
+            color: var(--text-muted);
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 60px;
+        }
+
+        .comparison-table th,
+        .comparison-table td {
+            padding: 14px 20px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.9rem;
+        }
+
+        .comparison-table th {
+            background: rgba(0, 102, 255, 0.08);
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        .comparison-table td:first-child {
+            text-align: right;
+            color: var(--text-secondary);
+        }
+
+        .comparison-table tr:hover td {
+            background: rgba(0, 102, 255, 0.04);
+        }
+
+        @media (max-width: 900px) {
+            .pricing-grid {
+                grid-template-columns: 1fr;
+                max-width: 420px;
+            }
+
+            .pricing-card.featured {
+                transform: none;
+            }
+
+            .comparison-table {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws" /></div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" /></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li class="has-mega-menu"><a href="services.html" class="nav-link"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow"></span></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid"><a href="web-development.html" class="mega-item"><span
+                                    class="mega-icon">🌐</span>
+                                <div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير
+                                        المواقع</strong><small data-ar="مواقع احترافية وسريعة"
+                                        data-en="Professional & fast websites">مواقع احترافية وسريعة</small></div>
+                            </a><a href="ecommerce.html" class="mega-item"><span class="mega-icon">🛒</span>
+                                <div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة
+                                        الإلكترونية</strong></div>
+                            </a><a href="mobile-apps.html" class="mega-item"><span class="mega-icon">📱</span>
+                                <div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong>
+                                </div>
+                            </a><a href="web-apps.html" class="mega-item"><span class="mega-icon">⚙️</span>
+                                <div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong>
+                                </div>
+                            </a><a href="ui-ux.html" class="mega-item"><span class="mega-icon">🎨</span>
+                                <div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong></div>
+                            </a><a href="seo.html" class="mega-item"><span class="mega-icon">🔍</span>
+                                <div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong></div>
+                            </a><a href="hosting.html" class="mega-item"><span class="mega-icon">☁️</span>
+                                <div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة
+                                        والصيانة</strong></div>
+                            </a></div>
+                    </div>
+                </li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link active" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="blog.html" class="nav-link" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="faq.html" class="nav-link" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+                </li>
+            </ul>
+            <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span class="theme-icon">☀️</span></button><a
+                    href="request-project.html" class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك"
+                        data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn"
+                    id="mobile-menu-btn"><span></span><span></span><span></span></button>
+            </div>
+        </nav>
+    </header>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك"
+                        data-en="Start Your Project">ابدأ مشروعك</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="page-hero-bg">
+                <div class="mesh-gradient"></div>
+                <div class="grid-bg"></div>
+            </div>
+            <div class="container"
+                style="padding-top: calc(var(--header-h) + 60px); padding-bottom: 80px; position: relative; z-index: 2;">
+                <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية"
+                        data-en="Home">الرئيسية</a><span></span><span data-ar="الأسعار" data-en="Pricing">الأسعار</span>
+                </div>
+                <div class="page-hero-content" style="max-width: 600px; margin: 0 auto; text-align: center;">
+                    <span class="section-badge reveal-up">خطط الأسعار</span>
+                    <h1 class="reveal-up">سعر <span class="gradient-text">يناسب كل مشروع</span></h1>
+                    <p class="reveal-up">خطط مرنة وشاملة تناسب المشاريع الصغيرة والمتوسطة والكبيرة مع إمكانية التخصيص
+                        الكامل</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="pricing-grid reveal-up">
+                    <!-- Starter -->
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-badge" data-ar="عرض خاص 🔥" data-en="Special Offer 🔥">عرض خاص 🔥</div>
+                        <div class="plan-name" data-ar="الباقة الأساسية" data-en="Basic Plan">الباقة الأساسية</div>
+                        <div class="plan-price">
+                            <span class="amount">400</span><span class="currency">$</span>
+                            <span class="period" data-ar="مشروع كامل" data-en="Full Project">مشروع كامل</span>
+                        </div>
+                        <p class="plan-desc" data-ar="مثالية للمشاريع الصغيرة والمواقع التعريفية"
+                            data-en="Ideal for small projects and landing pages">مثالية للمشاريع الصغيرة والمواقع
+                            التعريفية</p>
+                        <div class="plan-features">
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="موقع تعريفي (5 صفحات)"
+                                    data-en="Landing website (5 pages)">موقع تعريفي (5 صفحات)</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="تصميم نموذج واحد"
+                                    data-en="One design draft">تصميم نموذج واحد</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="تحسين SEO أساسي"
+                                    data-en="Basic SEO optimization">تحسين SEO أساسي</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="استضافة 6 أشهر"
+                                    data-en="6 months hosting">استضافة 6 أشهر</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="دعم 30 يوم"
+                                    data-en="30 days support">دعم 30 يوم</span></div>
+                            <div class="plan-feature disabled"><span class="cross"></span> <span
+                                    data-ar="نظام إدارة محتوى" data-en="Content Management System">نظام إدارة
+                                    محتوى</span></div>
+                            <div class="plan-feature disabled"><span class="cross"></span> <span
+                                    data-ar="تكامل بوابة دفع" data-en="Payment gateway integration">تكامل بوابة
+                                    دفع</span></div>
+                        </div>
+                        <a href="request-project.html" class="btn-outline" style="width: 100%; justify-content: center;"
+                            data-ar="ابدأ الآن" data-en="Start Now">ابدأ الآن</a>
+                    </div>
+
+                    <!-- Business -->
+                    <div class="pricing-card glass-card featured">
+                        <div class="pricing-badge" style="background: rgba(255,255,255,0.15); color: white;"
+                            data-ar="الأكثر طلباً ⭐" data-en="Most Popular ⭐">الأكثر طلباً ⭐</div>
+                        <div class="plan-name" data-ar="الباقة الاحترافية" data-en="Professional Plan">الباقة الاحترافية
+                        </div>
+                        <div class="plan-price">
+                            <span class="amount">1350</span><span class="currency">$</span>
+                            <span class="period" data-ar="مشروع كامل" data-en="Full Project">مشروع كامل</span>
+                        </div>
+                        <p class="plan-desc" data-ar="مثالية للأعمال المتوسطة والمتاجر الإلكترونية"
+                            data-en="Ideal for medium businesses and e-commerce">مثالية للأعمال المتوسطة والمتاجر
+                            الإلكترونية</p>
+                        <div class="plan-features">
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="موقع أو متجر كامل"
+                                    data-en="Complete website or store">موقع أو متجر كامل</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="تصاميم مخصصة"
+                                    data-en="Custom designs">تصاميم مخصصة</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="نظام إدارة محتوى"
+                                    data-en="Content Management System">نظام إدارة محتوى</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="تكامل بوابة دفع"
+                                    data-en="Payment gateway integration">تكامل بوابة دفع</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="SEO متقدم"
+                                    data-en="Advanced SEO">SEO متقدم</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="استضافة سنة كاملة"
+                                    data-en="Full year hosting">استضافة سنة كاملة</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="دعم 3 أشهر"
+                                    data-en="3 months support">دعم 3 أشهر</span></div>
+                        </div>
+                        <a href="request-project.html" class="btn-primary magnetic-btn"
+                            style="width: 100%; justify-content: center;"><span data-ar="ابدأ الآن"
+                                data-en="Start Now">ابدأ الآن</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                    </div>
+
+                    <!-- Enterprise -->
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-badge" data-ar="المؤسسات" data-en="Enterprise">المؤسسات</div>
+                        <div class="plan-name" data-ar="الباقة المؤسسية" data-en="Enterprise Plan">الباقة المؤسسية</div>
+                        <div class="plan-price">
+                            <span class="amount" style="font-size: 2rem;" data-ar="مخصص" data-en="Custom">مخصص</span>
+                            <span class="period" data-ar="حسب المشروع" data-en="Per Project">حسب المشروع</span>
+                        </div>
+                        <p class="plan-desc" data-ar="للمشاريع الكبيرة والمؤسسات والأنظمة المعقدة"
+                            data-en="For large projects, enterprises and complex systems">للمشاريع الكبيرة والمؤسسات
+                            والأنظمة المعقدة</p>
+                        <div class="plan-features">
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="حلول مخصصة بالكامل"
+                                    data-en="Fully custom solutions">حلول مخصصة بالكامل</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="تطبيق جوال + ويب"
+                                    data-en="Mobile + Web application">تطبيق جوال + ويب</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="ERP / CRM مدمج"
+                                    data-en="Integrated ERP / CRM">ERP / CRM مدمج</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="بنية تحتية سحابية"
+                                    data-en="Cloud infrastructure">بنية تحتية سحابية</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="فريق مخصص"
+                                    data-en="Dedicated team">فريق مخصص</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="SLA مضمون"
+                                    data-en="Guaranteed SLA">SLA مضمون</span></div>
+                            <div class="plan-feature"><span class="check">✓</span> <span data-ar="دعم مستمر"
+                                    data-en="Continuous support">دعم مستمر</span></div>
+                        </div>
+                        <a href="contact.html" class="btn-outline" style="width: 100%; justify-content: center;"
+                            data-ar="تحدث معنا" data-en="Contact Us">تحدث معنا</a>
+                    </div>
+                </div>
+
+                <!-- FAQ -->
+                <div class="section-header reveal-up" style="margin-top: 80px;">
+                    <span class="section-badge">أسئلة عن الأسعار</span>
+                    <h2 class="section-title">أسئلة شائعة <span class="gradient-text">حول الأسعار</span></h2>
+                </div>
+                <div class="faq-list" style="max-width: 800px; margin: 0 auto;">
+                    <div class="faq-item reveal-up">
+                        <button class="faq-question">هل يمكن تخصيص الباقات؟<span class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>نعم، جميع باقاتنا قابلة للتخصيص بالكامل حسب احتياجات مشروعك. تواصل معنا للحصول على عرض
+                                سعر مخصص.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up">
+                        <button class="faq-question">ما هي طرق الدفع المتاحة؟<span class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>نقبل التحويل البنكي، PayPal، وبطاقات الائتمان. يمكن تقسيط الدفعات على مراحل المشروع.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal-up">
+                        <button class="faq-question">ماذا يشمل الدعم بعد الإطلاق؟<span
+                                class="faq-icon">+</span></button>
+                        <div class="faq-answer">
+                            <p>يشمل الدعم إصلاح الأخطاء، التحديثات الأمنية، والمساعدة التقنية خلال فترة الضمان المتفق
+                                عليها.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <span class="section-badge">استشارة مجانية</span>
+                    <h2 class="cta-title">غير متأكد من <span class="gradient-text">الباقة المناسبة؟</span></h2>
+                    <p class="cta-desc">تحدث مع فريقنا واحصل على استشارة مجانية وعرض سعر مخصص لمشروعك</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn-primary magnetic-btn"><span>تحدث مع فريقنا</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="request-project.html" class="btn-secondary"><span data-ar="اطلب مشروعك"
+                                data-en="Request your project">اطلب مشروعك</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس"
+                            class="footer-logo" />
+                        <p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية"
+                            data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية
+                            استثنائية</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير
+                                    المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة
+                                    الإلكترونية</a></li>
+                            <li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات
+                                    الجوال</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                            <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل" data-en="Contact">تواصل</h4>
+                        <div class="contact-info">
+                            <div class="contact-item"><span>📧</span><a
+                                    href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div>
+                            <div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div>
+                            <div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431"
+                                    target="_blank">WhatsApp</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/global.js"></script>
+</body>
+
+</html>

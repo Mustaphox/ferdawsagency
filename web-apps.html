@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>تطبيقات الويب | وكالة الفردوس</title>
+  <meta name="description" content="أنظمة ERP وCRM ومنصات رقمية متكاملة  وكالة الفردوس للحلول الرقمية."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/global.css"/>
+  <style>
+    .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .feat-card{padding:28px;text-align:center}
+    .feat-icon{font-size:2rem;margin-bottom:14px;display:block}
+    .feat-card h3{font-size:.95rem;margin-bottom:8px}
+    .feat-card p{color:var(--text-secondary);font-size:.85rem;line-height:1.7}
+    @media(max-width:900px){.feat-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:500px){.feat-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body class="dark-mode">
+  <div id="loader" class="loader"><div class="loader-inner"><div class="loader-logo"><img src="LOGO REMOVEBG.png" alt="Ferdaws"/></div><div class="loader-bar"><div class="loader-progress"></div></div><p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p></div></div>
+  <header id="header" class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img"/></a>
+      <ul class="nav-links"><li><a href="index.html" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li><li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li><li class="has-mega-menu"><a href="services.html" class="nav-link active"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow">⋅</span></a><div class="mega-menu"><div class="mega-menu-grid"><a href="web-development.html" class="mega-item"><span class="mega-icon">🌐</span><div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</strong></div></a><a href="ecommerce.html" class="mega-item"><span class="mega-icon">🛒</span><div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</strong></div></a><a href="mobile-apps.html" class="mega-item"><span class="mega-icon">📱</span><div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong></div></a><a href="web-apps.html" class="mega-item"><span class="mega-icon">⚙️</span><div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong></div></a><a href="ui-ux.html" class="mega-item"><span class="mega-icon">🎨</span><div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong></div></a><a href="seo.html" class="mega-item"><span class="mega-icon">🔍</span><div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong></div></a><a href="hosting.html" class="mega-item"><span class="mega-icon">☁️</span><div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</strong></div></a></div></div></li><li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li><li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li><li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li></ul>
+      <div class="nav-actions"><button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle"><span class="theme-icon">☀️</span></button><a href="request-project.html" class="btn-request magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span></a><button class="mobile-menu-btn" id="mobile-menu-btn"><span></span><span></span><span></span></button></div>
+    </nav>
+  </header>
+  <div class="mobile-menu" id="mobile-menu"><div class="mobile-menu-inner"><ul class="mobile-nav-links"><li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li><li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li><li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li><li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li><li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</a></li></ul></div></div>
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-bg"><div class="mesh-gradient"></div><div class="grid-bg"></div></div>
+      <div class="container" style="padding-top:calc(var(--header-h) + 60px);padding-bottom:80px;position:relative;z-index:2;">
+        <div class="breadcrumb reveal-up"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span></span><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a><span></span><span data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</span></div>
+        <div class="page-hero-content">
+          <span class="section-badge reveal-up">⚙️ تطبيقات الويب</span>
+          <h1 class="reveal-up"><span class="gradient-text" data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</span></h1>
+          <p class="reveal-up">أنظمة ERP وCRM ومنصات رقمية متكاملة</p>
+          <div class="reveal-up" style="margin-top:28px;display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span><div class="btn-glow"></div></a>
+            <a href="portfolio.html" class="btn-secondary"><span>مشاهدة الأعمال</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal-up"><span class="section-badge">المميزات</span><h2 class="section-title">ما الذي <span class="gradient-text">نقدمه</span></h2></div>
+        <div class="feat-grid">
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">✨</span><h3>جودة عالمية</h3><p>نلتزم بأعلى معايير الجودة في كل مشروع نطوره</p></div>
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">⚡</span><h3>أداء فائق</h3><p>حلول محسّنة للأداء وسرعة التحميل</p></div>
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">🔒</span><h3>أمان متقدم</h3><p>حماية كاملة لبياناتك ومستخدميك</p></div>
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">📱</span><h3>تصميم متجاوب</h3><p>يعمل بشكل مثالي على جميع الأجهزة</p></div>
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">🛠️</span><h3>دعم مستمر</h3><p>فريق دعم متاح بعد الإطلاق</p></div>
+          <div class="feat-card glass-card reveal-up"><span class="feat-icon">📊</span><h3 data-ar="نتائج قابلة للقياس" data-en="Measurable Results">نتائج قابلة للقياس</h3><p>نتائج حقيقية وقابلة للقياس والتتبع</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--bg-dark-2);">
+      <div class="container">
+        <div class="section-header reveal-up"><span class="section-badge">العملية</span><h2 class="section-title">كيف <span class="gradient-text">نعمل</span></h2></div>
+        <div class="process-timeline">
+          <div class="process-step reveal-up"><div class="step-number glass-card">01</div><div class="step-content glass-card"><h3>الاستشارة</h3><p>نفهم أهدافك ونضع الاستراتيجية المناسبة</p></div></div>
+          <div class="process-step reveal-up"><div class="step-number glass-card">02</div><div class="step-content glass-card"><h3 data-ar="التصميم" data-en="Design">التصميم</h3><p>نصمم الحل المثالي ونعرضه للمراجعة</p></div></div>
+          <div class="process-step reveal-up"><div class="step-number glass-card">03</div><div class="step-content glass-card"><h3>التطوير</h3><p>نطور بأعلى معايير الجودة والأداء</p></div></div>
+          <div class="process-step reveal-up"><div class="step-number glass-card">04</div><div class="step-content glass-card"><h3>الإطلاق</h3><p>نطلق ونؤمن دعماً مستمراً</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="cta-section">
+      <div class="cta-bg"><div class="cta-glow"></div><div class="cta-grid-bg"></div></div>
+      <div class="container">
+        <div class="cta-content reveal-up">
+          <span class="section-badge" data-ar="ابدأ الآن" data-en="Start Now">ابدأ الآن</span>
+          <h2 class="cta-title">جاهز لتطوير <span class="gradient-text">تطبيقات الويب?</span></h2>
+          <p class="cta-desc">تواصل معنا واحصل على استشارة مجانية وعرض سعر مخصص</p>
+          <div class="cta-buttons">
+            <a href="request-project.html" class="btn-primary magnetic-btn"><span data-ar="ابدأ مشروعك الآن" data-en="Start Your Project Now">ابدأ مشروعك الآن</span><div class="btn-glow"></div></a>
+            <a href="pricing.html" class="btn-secondary"><span>عرض الأسعار</span></a>
+          </div>
+          <div class="cta-features"><span>✓ استشارة مجانية</span><span>✓ عرض سعر خلال 24 ساعة</span><span>✓ ضمان الجودة</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-top"><div class="container"><div class="footer-grid">
+      <div class="footer-col footer-brand"><img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="footer-logo"/><p data-ar="نحوّل الأفكار إلى منصات رقمية استثنائية" data-en="We turn ideas into exceptional digital platforms">نحوّل الأفكار إلى منصات رقمية استثنائية</p></div>
+      <div class="footer-col"><h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4><ul><li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li><li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li><li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li></ul></div>
+      <div class="footer-col"><h4 data-ar="الشركة" data-en="Company">الشركة</h4><ul><li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li><li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li></ul></div>
+      <div class="footer-col"><h4 data-ar="تواصل" data-en="Contact">تواصل</h4><div class="contact-info"><div class="contact-item"><span>📧</span><a href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a></div><div class="contact-item"><span>📱</span><a href="tel:+213665309431">+213665309431</a></div><div class="contact-item"><span>💬</span><a href="https://wa.me/213665309431" target="_blank">WhatsApp</a></div></div></div>
+    </div></div></div>
+    <div class="footer-bottom"><div class="container"><p> 2026 وكالة الفردوس | Ferdaws Agency</p></div></div>
+  </footer>
+  <script src="js/global.js"></script>
+</body>
+</html>

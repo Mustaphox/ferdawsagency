@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>وكالة الفردوس | Ferdaws Agency - نطوّر مواقع وتطبيقات وأنظمة رقمية</title>
+    <meta name="description"
+        content="وكالة الفردوس - نطوّر مواقع وتطبيقات وأنظمة رقمية تصنع النجاح. خبرة +5 سنوات في تطوير المنتجات الرقمية الاحترافية." />
+    <meta name="keywords" content="وكالة الفردوس, تطوير مواقع, تطبيقات, برمجة, سيو, تصميم" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/home.css" />
+</head>
+
+<body class="dark-mode" data-page="home">
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-inner">
+            <div class="loader-logo">
+                <img src="LOGO REMOVEBG.png" alt="Ferdaws Agency" />
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="logo-img" />
+            </a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" class="nav-link" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li class="has-mega-menu">
+                    <a href="services.html" class="nav-link"><span data-ar="خدماتنا" data-en="Services">خدماتنا</span> <span class="arrow"></span></a>
+                    <div class="mega-menu">
+                        <div class="mega-menu-grid">
+                            <a href="web-development.html" class="mega-item">
+                                <span class="mega-icon">🌐</span>
+                                <div><strong data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</strong><small data-ar="مواقع احترافية وسريعة" data-en="Professional & fast websites">مواقع احترافية وسريعة</small></div>
+                            </a>
+                            <a href="ecommerce.html" class="mega-item">
+                                <span class="mega-icon">🛒</span>
+                                <div><strong data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</strong><small data-ar="متاجر رقمية متكاملة" data-en="Full-featured online stores">متاجر رقمية متكاملة</small></div>
+                            </a>
+                            <a href="mobile-apps.html" class="mega-item">
+                                <span class="mega-icon">📱</span>
+                                <div><strong data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</strong><small>iOS & Android & Flutter</small></div>
+                            </a>
+                            <a href="web-apps.html" class="mega-item">
+                                <span class="mega-icon">⚙️</span>
+                                <div><strong data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</strong><small>ERP & CRM & لوحات تحكم</small></div>
+                            </a>
+                            <a href="ui-ux.html" class="mega-item">
+                                <span class="mega-icon">🎨</span>
+                                <div><strong data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</strong><small data-ar="تجارب مستخدم استثنائية" data-en="Outstanding user experiences">تجارب مستخدم استثنائية</small></div>
+                            </a>
+                            <a href="seo.html" class="mega-item">
+                                <span class="mega-icon">🔍</span>
+                                <div><strong data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</strong><small data-ar="تصدّر نتائج البحث" data-en="Top search engine rankings">تصدّر نتائج البحث</small></div>
+                            </a>
+                            <a href="hosting.html" class="mega-item">
+                                <span class="mega-icon">☁️</span>
+                                <div><strong data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</strong><small data-ar="أداء مستمر وأمان عالي" data-en="Continuous performance & security">أداء مستمر وأمان عالي</small></div>
+                            </a>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="portfolio.html" class="nav-link" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" class="nav-link" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="blog.html" class="nav-link" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="faq.html" class="nav-link" data-ar="الأسئلة" data-en="FAQ">الأسئلة</a></li>
+                <li><a href="contact.html" class="nav-link" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="lang-toggle" aria-label="Language">EN</button>
+                <button class="theme-toggle" id="theme-toggle" aria-label="تبديل المظهر">
+                    <span class="theme-icon">☀️</span>
+                </button>
+                <a href="request-project.html" class="btn-request magnetic-btn">
+                    <span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                <li><a href="services.html" data-ar="خدماتنا" data-en="Services">خدماتنا</a></li>
+                <li><a href="web-development.html" class="sub" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                <li><a href="ecommerce.html" class="sub" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                <li><a href="mobile-apps.html" class="sub" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li>
+                <li><a href="web-apps.html" class="sub" data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</a></li>
+                <li><a href="ui-ux.html" class="sub" data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</a></li>
+                <li><a href="seo.html" class="sub" data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</a></li>
+                <li><a href="hosting.html" class="sub" data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</a></li>
+                <li><a href="portfolio.html" data-ar="أعمالنا" data-en="Portfolio">أعمالنا</a></li>
+                <li><a href="pricing.html" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                <li><a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                <li><a href="faq.html" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                <li><a href="contact.html" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a></li>
+                <li><a href="request-project.html" class="mobile-cta" data-ar="ابدأ مشروعك ←" data-en="Start Your Project →">ابدأ مشروعك ←</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- ====== HERO SECTION ====== -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg">
+                <canvas id="hero-canvas"></canvas>
+                <div class="mesh-gradient"></div>
+                <div class="hero-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                    <div class="shape shape-4"></div>
+                </div>
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+
+            <div class="hero-content container">
+                <div class="hero-badge reveal-up">
+                    <span class="badge-dot"></span>
+                    <span data-ar="وكالة رقمية متكاملة Ferdaws Agency" data-en="Full-Service Digital Agency — Ferdaws Agency">وكالة رقمية متكاملة Ferdaws Agency</span>
+                </div>
+
+                <h1 class="hero-title reveal-up">
+                    <span class="title-ar" data-ar="نطوّر مواقع وتطبيقات وأنظمة رقمية" data-en="We Build Websites, Apps & Digital Systems">نطوّر مواقع وتطبيقات وأنظمة رقمية</span>
+                    <span class="title-highlight gradient-text" data-ar="تصنع النجاح" data-en="That Drive Success">تصنع النجاح</span>
+                </h1>
+
+                <p class="hero-subtitle reveal-up">
+                    Building Powerful Digital Experiences That Drive Growth
+                </p>
+                <p class="hero-desc reveal-up">
+                    نحوّل أفكارك إلى منصات رقمية استثنائية من المواقع إلى التطبيقات والأنظمة الذكية، نبني الحلول التي
+                    تُفرق بك عن المنافسين.
+                </p>
+
+                <div class="hero-cta reveal-up">
+                    <a href="request-project.html" class="btn-primary magnetic-btn">
+                        <span data-ar="ابدأ مشروعك الآن" data-en="Start Your Project Now">ابدأ مشروعك الآن</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="portfolio.html" class="btn-secondary">
+                        <span data-ar="استعرض أعمالنا" data-en="View Our Work">استعرض أعمالنا</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-stats reveal-up">
+                    <div class="stat-card glass-card">
+                        <span class="stat-number counter" data-target="150">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-ar="مشروع منجز" data-en="Projects Delivered">مشروع منجز</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number counter" data-target="80">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-ar="عميل راضٍ" data-en="Happy Clients">عميل راضٍ</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number counter" data-target="5">0</span>
+                        <span class="stat-suffix">+</span>
+                        <span class="stat-label" data-ar="سنوات خبرة" data-en="Years Experience">سنوات خبرة</span>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="stat-number counter" data-target="99">0</span>
+                        <span class="stat-suffix">%</span>
+                        <span class="stat-label" data-ar="رضا العملاء" data-en="Client Satisfaction">رضا العملاء</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+                <span data-ar="اسكرول للأسفل" data-en="Scroll Down">اسكرول للأسفل</span>
+            </div>
+        </section>
+
+        <!-- ====== SERVICES SECTION ====== -->
+        <section class="services-section section" id="services">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge" data-ar="خدماتنا المتميزة" data-en="Our Premium Services">خدماتنا المتميزة</span>
+                    <h2 class="section-title"><span data-ar="نقدم حلولاً رقمية " data-en="We Deliver Comprehensive Digital ">نقدم حلولاً رقمية </span><span class="gradient-text" data-ar="شاملة" data-en="Solutions" data-ar="شاملة" data-en="Solutions">شاملة</span></h2>
+                    <p class="section-desc" data-ar="من التصميم إلى التطوير والتسويق نمتلك كل ما تحتاجه لبناء حضور رقمي قوي" data-en="From design to development and marketing, we have everything you need for a strong digital presence">من التصميم إلى التطوير والتسويق نمتلك كل ما تحتاجه لبناء حضور رقمي قوي</p>
+                </div>
+
+                <div class="services-grid">
+                    <a href="web-development.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">🌐</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</h3>
+                        <p data-ar="مواقع احترافية بتقنيات حديثة، سريعة وآمنة وجذابة تعكس هويتك الرقمية" data-en="Professional websites with modern tech — fast, secure, and visually stunning">مواقع احترافية بتقنيات حديثة، سريعة وآمنة وجذابة تعكس هويتك الرقمية</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+
+                    <a href="ecommerce.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">🛒</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</h3>
+                        <p data-ar="متاجر رقمية احترافية مع بوابات دفع آمنة وأنظمة إدارة مخزون متكاملة" data-en="Professional online stores with secure payment gateways and inventory management">متاجر رقمية احترافية مع بوابات دفع آمنة وأنظمة إدارة مخزون متكاملة</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+
+                    <a href="mobile-apps.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">📱</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</h3>
+                        <p data-ar="تطبيقات iOS وAndroid وFlutter عالية الأداء تمنح مستخدميك تجربة لا تُنسى" data-en="High-performance iOS, Android & Flutter apps for an unforgettable user experience">تطبيقات iOS وAndroid وFlutter عالية الأداء تمنح مستخدميك تجربة لا تُنسى</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+
+                    <a href="web-apps.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">⚙️</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</h3>
+                        <p data-ar="أنظمة ERP وCRM ولوحات بيانات ومنصات مخصصة لإدارة أعمالك بذكاء" data-en="ERP, CRM, dashboards, and custom platforms to manage your business smartly">أنظمة ERP وCRM ولوحات بيانات ومنصات مخصصة لإدارة أعمالك بذكاء</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+
+                    <a href="ui-ux.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">🎨</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</h3>
+                        <p data-ar="تصميمات إبداعية تجمع بين الجمال والوظيفية لتمنح مستخدمك أفضل تجربة" data-en="Creative designs that blend beauty with functionality for the best user experience">تصميمات إبداعية تجمع بين الجمال والوظيفية لتمنح مستخدمك أفضل تجربة</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+
+                    <a href="seo.html" class="service-card glass-card reveal-up magnetic-card">
+                        <div class="service-icon-wrap">
+                            <div class="service-icon">🔍</div>
+                            <div class="service-glow"></div>
+                        </div>
+                        <h3 data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</h3>
+                        <p data-ar="استراتيجيات SEO احترافية تضعك في صدارة نتائج جوجل وتجلب العملاء" data-en="Professional SEO strategies that put you at the top of Google and bring in clients">استراتيجيات SEO احترافية تضعك في صدارة نتائج جوجل وتجلب العملاء</p>
+                        <span class="service-link"><span data-ar="اكتشف الخدمة" data-en="Learn More">اكتشف الخدمة</span> <svg width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" />
+                            </svg></span>
+                        <div class="card-border"></div>
+                    </a>
+                </div>
+
+                <div class="section-cta reveal-up">
+                    <a href="services.html" class="btn-outline" data-ar="عرض جميع الخدمات" data-en="View All Services">عرض جميع الخدمات</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== WHY CHOOSE US ====== -->
+        <section class="why-section section" id="why">
+            <div class="container">
+                <div class="why-wrapper">
+                    <div class="why-content reveal-up">
+                        <span class="section-badge" data-ar="لماذا نحن؟" data-en="Why Choose Us?">لماذا نحن؟</span>
+                        <h2 class="section-title"><span data-ar="ما يجعلنا " data-en="What Makes Us ">ما يجعلنا </span><span class="gradient-text" data-ar="مختلفين" data-en="Different" data-ar="مختلفين" data-en="Different">مختلفين</span></h2>
+                        <p class="section-desc">نجمع بين الابتكار التقني والخبرة الإبداعية لنقدم لك أفضل ما في العالم
+                            الرقمي</p>
+
+                        <div class="features-list">
+                            <div class="feature-item reveal-up">
+                                <div class="feature-icon">🚀</div>
+                                <div class="feature-text">
+                                    <h4 data-ar="التسليم في الوقت المحدد" data-en="On-Time Delivery">التسليم في الوقت المحدد</h4>
+                                    <p data-ar="نلتزم بالمواعيد ونحترم وقتك مشاريعنا تُسلَّم في موعدها دائماً" data-en="We respect your time — our projects are always delivered on schedule">نلتزم بالمواعيد ونحترم وقتك مشاريعنا تُسلَّم في موعدها دائماً</p>
+                                </div>
+                            </div>
+                            <div class="feature-item reveal-up">
+                                <div class="feature-icon">💎</div>
+                                <div class="feature-text">
+                                    <h4 data-ar="جودة على مستوى عالمي" data-en="World-Class Quality">جودة على مستوى عالمي</h4>
+                                    <p data-ar="نستخدم أفضل التقنيات ومعايير الجودة العالمية في كل مشروع" data-en="We use the best technologies and global quality standards in every project">نستخدم أفضل التقنيات ومعايير الجودة العالمية في كل مشروع</p>
+                                </div>
+                            </div>
+                            <div class="feature-item reveal-up">
+                                <div class="feature-icon">🛡️</div>
+                                <div class="feature-text">
+                                    <h4 data-ar="دعم مستمر على مدار الساعة" data-en="24/7 Continuous Support">دعم مستمر على مدار الساعة</h4>
+                                    <p data-ar="فريقنا متاح دائماً لدعمك وصيانة مشروعك بعد الإطلاق" data-en="Our team is always available to support and maintain your project after launch">فريقنا متاح دائماً لدعمك وصيانة مشروعك بعد الإطلاق</p>
+                                </div>
+                            </div>
+                            <div class="feature-item reveal-up">
+                                <div class="feature-icon">📊</div>
+                                <div class="feature-text">
+                                    <h4 data-ar="نتائج قابلة للقياس" data-en="Measurable Results">نتائج قابلة للقياس</h4>
+                                    <p data-ar="نعمل على تحقيق أهدافك الرقمية بمؤشرات أداء واضحة وقابلة للقياس" data-en="We work to achieve your digital goals with clear and measurable performance indicators">نعمل على تحقيق أهدافك الرقمية بمؤشرات أداء واضحة وقابلة للقياس</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== PORTFOLIO SECTION ====== -->
+        <section class="portfolio-section section" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge" data-ar="أعمالنا المميزة" data-en="Featured Work">أعمالنا المميزة</span>
+                    <h2 class="section-title"><span data-ar="مشاريع تتحدث " data-en="Projects That Speak ">مشاريع تتحدث </span><span class="gradient-text" data-ar="عن نفسها" data-en="For Themselves" data-ar="عن نفسها" data-en="For Themselves">عن نفسها</span></h2>
+                    <p class="section-desc" data-ar="نماذج من أحدث مشاريعنا التي حققت نتائج استثنائية لعملائنا" data-en="Samples of our latest projects that delivered exceptional results for our clients">نماذج من أحدث مشاريعنا التي حققت نتائج استثنائية لعملائنا</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <div class="portfolio-item reveal-up">
+                        <div class="portfolio-card glass-card">
+                            <div class="portfolio-img"
+                                style="background: url('images project/atyaf aoud.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                                <div class="portfolio-overlay">
+                                    <a href="project.html" class="portfolio-link" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <span class="portfolio-tag" data-ar="متجر إلكتروني" data-en="E-Commerce Store">متجر إلكتروني</span>
+                                <h3 data-ar="أطياف العود" data-en="Atyaf Al-Oud">أطياف العود</h3>
+                                <p data-ar="متجر عطور رقمي متكامل يوفر تجربة تسوق إلكترونية فاخرة لعملاء النخبة." data-en="A premium online perfume store offering a luxury shopping experience for elite clients.">متجر عطور رقمي متكامل يوفر تجربة تسوق إلكترونية فاخرة لعملاء النخبة.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item reveal-up">
+                        <div class="portfolio-card glass-card">
+                            <div class="portfolio-img"
+                                style="background: url('images project/asia buildings.png') center/cover no-repeat; border-bottom: 1px solid var(--border);">
+                                <div class="portfolio-overlay">
+                                    <a href="project.html" class="portfolio-link" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <span class="portfolio-tag" data-ar="موقع مؤسسي" data-en="Corporate Website">موقع مؤسسي</span>
+                                <h3 data-ar="مجموعة آسيا للمباني" data-en="Asia Buildings Group">مجموعة آسيا للمباني</h3>
+                                <p data-ar="موقع تعريفي احترافي لشركة مقاولات وبناء، يعكس الثقة والموثوقية." data-en="A professional corporate website for a construction company, reflecting trust and reliability.">موقع تعريفي احترافي لشركة مقاولات وبناء، يعكس الثقة والموثوقية.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item reveal-up">
+                        <div class="portfolio-card glass-card">
+                            <div class="portfolio-img"
+                                style="background: url('images project/fils.png') center/cover no-repeat; background-position: top; border-bottom: 1px solid var(--border);">
+                                <div class="portfolio-overlay">
+                                    <a href="project.html" class="portfolio-link" data-ar="عرض المشروع" data-en="View Project">عرض المشروع</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <span class="portfolio-tag" data-ar="منصة ويب (SaaS)" data-en="Web Platform (SaaS)">منصة ويب (SaaS)</span>
+                                <h3 data-ar="نظام Fils المالي" data-en="Fils Financial System">نظام Fils المالي</h3>
+                                <p data-ar="نظام محاسبي وإداري متطور سحابي للمؤسسات والشركات الناشئة." data-en="An advanced cloud-based accounting and management system for businesses and startups.">نظام محاسبي وإداري متطور سحابي للمؤسسات والشركات الناشئة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-cta reveal-up">
+                    <a href="portfolio.html" class="btn-outline" data-ar="عرض جميع الأعمال" data-en="View All Work">عرض جميع الأعمال</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== PROCESS SECTION ====== -->
+        <section class="process-section section" id="process">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge" data-ar="كيف نعمل" data-en="How We Work">كيف نعمل</span>
+                    <h2 class="section-title"><span data-ar="منهجية عمل " data-en="A Professional Work ">منهجية عمل </span><span class="gradient-text" data-ar="احترافية" data-en="Methodology" data-ar="احترافية" data-en="Methodology">احترافية</span></h2>
+                    <p class="section-desc" data-ar="نتبع منهجية واضحة ومثبتة تضمن لك أفضل النتائج في كل مشروع" data-en="We follow a clear and proven methodology that guarantees the best results for every project">نتبع منهجية واضحة ومثبتة تضمن لك أفضل النتائج في كل مشروع</p>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">01</div>
+                        <div class="step-content glass-card">
+                            <h3 data-ar="الاستشارة والتخطيط" data-en="Consultation & Planning">الاستشارة والتخطيط</h3>
+                            <p data-ar="نجلس معك لفهم أهدافك واحتياجاتك ونضع خطة شاملة لمشروعك" data-en="We sit with you to understand your goals and needs, and develop a comprehensive plan">نجلس معك لفهم أهدافك واحتياجاتك ونضع خطة شاملة لمشروعك</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">02</div>
+                        <div class="step-content glass-card">
+                            <h3 data-ar="التصميم والنموذج الأولي" data-en="Design & Prototyping">التصميم والنموذج الأولي</h3>
+                            <p data-ar="نصمم واجهات مستخدم احترافية ونبني نماذج تفاعلية لمراجعتك" data-en="We design professional user interfaces and build interactive prototypes for your review">نصمم واجهات مستخدم احترافية ونبني نماذج تفاعلية لمراجعتك</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">03</div>
+                        <div class="step-content glass-card">
+                            <h3 data-ar="البرمجة والتطوير" data-en="Development & Coding">البرمجة والتطوير</h3>
+                            <p data-ar="نطوّر مشروعك بأحدث التقنيات مع تحديثات دورية وتواصل مستمر" data-en="We develop your project with the latest technologies, with regular updates and ongoing communication">نطوّر مشروعك بأحدث التقنيات مع تحديثات دورية وتواصل مستمر</p>
+                        </div>
+                    </div>
+                    <div class="process-step reveal-up">
+                        <div class="step-number glass-card">04</div>
+                        <div class="step-content glass-card">
+                            <h3 data-ar="الاختبار والإطلاق" data-en="Testing & Launch">الاختبار والإطلاق</h3>
+                            <p>نختبر المشروع بدقة ونضمن أداءه المثالي قبل الإطلاق الرسمي</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== TECHNOLOGIES SECTION ====== -->
+        <section class="tech-section section" id="technologies">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">تقنياتنا</span>
+                    <h2 class="section-title">نبني بأحدث <span class="gradient-text">التقنيات</span></h2>
+                </div>
+                <div class="tech-marquee">
+                    <div class="tech-track">
+                        <div class="tech-badge">React.js</div>
+                        <div class="tech-badge">Next.js</div>
+                        <div class="tech-badge">Vue.js</div>
+                        <div class="tech-badge">Node.js</div>
+                        <div class="tech-badge">Python</div>
+                        <div class="tech-badge">Laravel</div>
+                        <div class="tech-badge">Flutter</div>
+                        <div class="tech-badge">React Native</div>
+                        <div class="tech-badge">TypeScript</div>
+                        <div class="tech-badge">MongoDB</div>
+                        <div class="tech-badge">PostgreSQL</div>
+                        <div class="tech-badge">AWS</div>
+                        <div class="tech-badge">Docker</div>
+                        <div class="tech-badge">GraphQL</div>
+                        <!-- Duplicate for infinite scroll -->
+                        <div class="tech-badge">React.js</div>
+                        <div class="tech-badge">Next.js</div>
+                        <div class="tech-badge">Vue.js</div>
+                        <div class="tech-badge">Node.js</div>
+                        <div class="tech-badge">Python</div>
+                        <div class="tech-badge">Laravel</div>
+                        <div class="tech-badge">Flutter</div>
+                        <div class="tech-badge">React Native</div>
+                        <div class="tech-badge">TypeScript</div>
+                        <div class="tech-badge">MongoDB</div>
+                        <div class="tech-badge">PostgreSQL</div>
+                        <div class="tech-badge">AWS</div>
+                        <div class="tech-badge">Docker</div>
+                        <div class="tech-badge">GraphQL</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== TESTIMONIALS SECTION ====== -->
+        <section class="testimonials-section section" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">آراء عملائنا</span>
+                    <h2 class="section-title">يتحدثون عنا <span class="gradient-text">بفخر</span></h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-card reveal-up">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"وكالة الفردوس حوّلت فكرتي إلى منصة رقمية ناجحة في وقت قياسي. الاحترافية والجودة لا تضاهى."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">أ.م</div>
+                            <div>
+                                <strong>أحمد محمد</strong>
+                                <span>مؤسس شركة ريادية</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-card reveal-up featured">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"الفريق متميز جداً في التعامل والتقنية موقع متجري تجاوز كل توقعاتي وزاد مبيعاتي بنسبة
+                            300%!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">س.ع</div>
+                            <div>
+                                <strong>سارة العتيبي</strong>
+                                <span>صاحبة متجر إلكتروني</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card glass-card reveal-up">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p>"تطبيق الجوال الذي طوّروه لشركتي غيّر طريقة عملنا بالكامل. دعم ممتاز ومتابعة مستمرة."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">خ.ر</div>
+                            <div>
+                                <strong>خالد الرشيد</strong>
+                                <span>مدير تنفيذي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== LATEST ARTICLES ====== -->
+        <section class="articles-section section" id="articles">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge" data-ar="المدونة" data-en="Blog">المدونة</span>
+                    <h2 class="section-title">أحدث <span class="gradient-text">المقالات</span></h2>
+                    <p class="section-desc">نشاركك أحدث رؤانا وخبراتنا في عالم التقنية والتسويق الرقمي</p>
+                </div>
+
+                <div class="articles-grid">
+                    <a href="blog-single.html" class="article-card glass-card reveal-up">
+                        <div class="article-img" style="background: linear-gradient(135deg, #0066FF15, #00B8FF15)">
+                            <span class="article-category">تطوير الويب</span>
+                        </div>
+                        <div class="article-body">
+                            <h3>أفضل تقنيات تطوير المواقع في 2025</h3>
+                            <p>نستعرض أحدث أطر العمل والأدوات التي تُحدث ثورة في عالم تطوير الويب</p>
+                            <div class="article-meta">
+                                <span>5 يوليو 2025</span>
+                                <span>5 دقائق قراءة</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="blog-single.html" class="article-card glass-card reveal-up">
+                        <div class="article-img" style="background: linear-gradient(135deg, #00B8FF15, #0066FF15)">
+                            <span class="article-category">SEO</span>
+                        </div>
+                        <div class="article-body">
+                            <h3>كيف تتصدر نتائج جوجل في 2025</h3>
+                            <p>استراتيجيات SEO متقدمة للوصول إلى المركز الأول في نتائج البحث</p>
+                            <div class="article-meta">
+                                <span>1 يوليو 2025</span>
+                                <span>7 دقائق قراءة</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="blog-single.html" class="article-card glass-card reveal-up">
+                        <div class="article-img" style="background: linear-gradient(135deg, #0B1F4D30, #0066FF15)">
+                            <span class="article-category">تصميم</span>
+                        </div>
+                        <div class="article-body">
+                            <h3>مبادئ تصميم UX التي تضاعف مبيعاتك</h3>
+                            <p>كيف يؤثر تصميم تجربة المستخدم على قرارات الشراء ونمو الأعمال</p>
+                            <div class="article-meta">
+                                <span>25 يونيو 2025</span>
+                                <span>6 دقائق قراءة</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="section-cta reveal-up">
+                    <a href="blog.html" class="btn-outline">عرض جميع المقالات</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====== CTA SECTION ====== -->
+        <section class="cta-section section" id="cta">
+            <div class="cta-bg">
+                <div class="cta-glow"></div>
+                <div class="cta-grid-bg"></div>
+            </div>
+            <div class="container">
+                <div class="cta-content reveal-up">
+                    <span class="section-badge">هل أنت مستعد؟</span>
+                    <h2 class="cta-title"><span data-ar="ابدأ مشروعك الرقمي " data-en="Start Your Digital Project ">ابدأ مشروعك الرقمي </span><span class="gradient-text" data-ar="اليوم" data-en="Today">اليوم</span></h2>
+                    <p class="cta-desc">تواصل معنا الآن للحصول على استشارة مجانية وعرض سعر مخصص لمشروعك</p>
+                    <div class="cta-buttons">
+                        <a href="request-project.html" class="btn-primary magnetic-btn">
+                            <span data-ar="ابدأ مشروعك الآن" data-en="Start Your Project Now">ابدأ مشروعك الآن</span>
+                            <div class="btn-glow"></div>
+                        </a>
+                        <a href="contact.html" class="btn-secondary">
+                            <span>تحدث مع فريقنا</span>
+                        </a>
+                    </div>
+                    <div class="cta-features">
+                        <span>✓ استشارة مجانية</span>
+                        <span>✓ عرض سعر خلال 24 ساعة</span>
+                        <span>✓ ضمان الجودة</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer" id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-brand">
+                        <img src="LOGO REMOVEBG.png" alt="وكالة الفردوس" class="footer-logo" />
+                        <p>نحوّل الأفكار إلى منصات رقمية استثنائية وكالة رقمية متكاملة لبناء حضورك الرقمي المثالي</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="TikTok">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 data-ar="خدماتنا" data-en="Services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="web-development.html" data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</a></li>
+                            <li><a href="ecommerce.html" data-ar="التجارة الإلكترونية" data-en="E-Commerce">التجارة الإلكترونية</a></li>
+                            <li><a href="mobile-apps.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li>
+                            <li><a href="web-apps.html" data-ar="تطبيقات الويب" data-en="Web Applications">تطبيقات الويب</a></li>
+                            <li><a href="ui-ux.html" data-ar="تصميم UI/UX" data-en="UI/UX Design">تصميم UI/UX</a></li>
+                            <li><a href="seo.html" data-ar="خدمات SEO" data-en="SEO Services">خدمات SEO</a></li>
+                            <li><a href="hosting.html" data-ar="الاستضافة والصيانة" data-en="Hosting & Maintenance">الاستضافة والصيانة</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 data-ar="أعمالنا" data-en="Portfolio">أعمالنا</h4>
+                        <ul>
+                            <li><a href="portfolio.html">جميع المشاريع</a></li>
+                            <li><a href="portfolio.html">مواقع إلكترونية</a></li>
+                            <li><a href="portfolio.html">متاجر إلكترونية</a></li>
+                            <li><a href="portfolio.html" data-ar="تطبيقات الجوال" data-en="Mobile Apps">تطبيقات الجوال</a></li>
+                            <li><a href="portfolio.html">لوحات التحكم</a></li>
+                            <li><a href="portfolio.html">منصات SaaS</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 data-ar="الشركة" data-en="Company">الشركة</h4>
+                        <ul>
+                            <li><a href="about.html" data-ar="من نحن" data-en="About Us">من نحن</a></li>
+                            <li><a href="blog.html" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+                            <li><a href="faq.html" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a></li>
+                            <li><a href="pricing.html" data-ar="الأسعار" data-en="Pricing">الأسعار</a></li>
+                            <li><a href="careers.html">انضم إلينا</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <span>📧</span>
+                                <a href="mailto:mof.fg.7@gmail.com">mof.fg.7@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <span>📱</span>
+                                <a href="tel:+213665309431">+213665309431</a>
+                            </div>
+                            <div class="contact-item">
+                                <span>💬</span>
+                                <a href="https://wa.me/213665309431" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+                            </div>
+                        </div>
+                        <div class="newsletter-form">
+                            <p>اشترك في نشرتنا الإخبارية</p>
+                            <form class="newsletter-input">
+                                <input type="email" placeholder="بريدك الإلكتروني" />
+                                <button type="submit">→</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p> 2026 وكالة الفردوس | Ferdaws Agency. جميع الحقوق محفوظة.</p>
+                <div class="footer-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">شروط الاستخدام</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/global.js"></script>
+    <script src="js/home.js"></script>
+</body>
+
+</html>
